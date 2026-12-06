@@ -50,3 +50,6 @@ Not added: the longer Active Directory certificate-services write-up (a safety c
 
 ## Domain Exploitation: ESC15 (AD CS) extended section
 The document's extended ESC15 section (five attack paths, impact, how it is carried out) is now in **both** editions: the Hebrew text unchanged in `book-he`, and an English translation in `book`, both placed after the "CERTIFICATE ENROLLMENT" line. Kept as in the source: the sentence that says taking over a CA is "almost impossible to detect", and the tool descriptions (Certify, Rubeus, Impacket), which are the author's wording.
+
+## AV / EDR page
+`knowledge/offensive-security/av-edr-detection.md` (English only) was written from the pasted AV/EDR notes. It keeps the foundations (AV vs. EDR, how products monitor programs) and the blue-team detection indicators. The pasted bypass techniques and code were left out on purpose, in line with the earlier safety stop on the Evasions page.

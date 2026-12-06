@@ -37,6 +37,7 @@
   - [EMBEDDED](knowledge/os-s/embedded.md)
 - [Offensive Security]()
   - [Evasions](knowledge/offensive-security/evasions.md)
+  - [How AV and EDR Detect Threats](knowledge/offensive-security/av-edr-detection.md)
   - [Vulnerability Research](knowledge/offensive-security/vulnerability-research/index.md)
     - [Process Exploitation](knowledge/offensive-security/vulnerability-research/process-exploitation.md)
     - [Memory Exploitation](knowledge/offensive-security/vulnerability-research/memory-exploitation/index.md)
