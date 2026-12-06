@@ -8,6 +8,6 @@ src = "src"
 default-theme = "light"
 preferred-dark-theme = "light"
 additional-css = ["theme/girly.css"]
-additional-js = ["theme/checklist.js", "theme/lang-switch.js"]
+additional-js = ["theme/checklist.js", "theme/lang-switch.js", "theme/disclaimer.js"]
 site-url = "/cyber-notes-en/"
 git-repository-url = "https://github.com/ss0phxss/cyber-notes-en"

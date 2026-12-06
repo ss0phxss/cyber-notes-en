@@ -29,7 +29,7 @@ jobs:
         run: mdbook build book
       - name: Build Hebrew edition (into book/book/he)
         run: |
-          cp book/theme/girly.css book/theme/checklist.js book/theme/lang-switch.js book/theme/favicon.png book-he/theme/
+          cp book/theme/girly.css book/theme/checklist.js book/theme/lang-switch.js book/theme/disclaimer.js book/theme/favicon.png book-he/theme/
           mdbook build book-he
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

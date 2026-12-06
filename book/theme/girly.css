@@ -216,3 +216,7 @@ input[type="checkbox"] { accent-color: var(--accent); width: 1.15em; height: 1.1
 /* hero cat on the main page */
 img.hero-cat { display: block; margin: 0.5em auto 1.2em; border: 0; border-radius: 0; box-shadow: none; max-width: 260px; width: 60%; animation: kitty-bob 3.5s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) { img.hero-cat { animation: none; } }
+
+/* disclaimer shown on every page */
+blockquote.disclaimer { border-color: var(--accent); border-inline-start-color: var(--accent); font-size: 0.93em; }
+blockquote.disclaimer::before { content: "⚠ "; color: var(--accent); }

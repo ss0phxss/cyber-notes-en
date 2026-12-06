@@ -1,7 +1,5 @@
 # Container Escape
 
-> **Lab and CTF use only.** Everything on this page is for machines you own or are explicitly allowed to test: your own VM, CTFs, HackTheBox and TryHackMe rooms. Never run any of it against a system you don't have permission for.
-
 ## Overview
 
 A container is a normal Linux process with a restricted view of the host. It is **not** a VM. A **container escape** means getting out of those restrictions and reaching the host, or other containers' resources.
