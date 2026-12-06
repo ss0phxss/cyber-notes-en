@@ -1,0 +1,8 @@
+# build output
+book/book/
+
+# raw Hebrew crawl (working copies, contain signed GitBook URLs)
+raw-he/
+source-he/
+
+.DS_Store

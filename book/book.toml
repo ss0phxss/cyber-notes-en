@@ -1,0 +1,10 @@
+[book]
+title = "Cyber Security Notes (English edition)"
+authors = ["Sophia Shwajkowski"]
+language = "en"
+src = "src"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "light"
+additional-css = ["theme/girly.css"]

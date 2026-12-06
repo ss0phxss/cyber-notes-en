@@ -1,0 +1,25 @@
+# Notes: g6-web-intro-recon-cloud
+
+- intro.md: "A token looks like this:" ends with nothing after it (JWT example missing); kept, added HTML comment.
+- intro.md: "Tim Berner" (HTTP developed by) written as Tim Berners-Lee (typo fix). HTTP was actually invented at CERN by him; fine.
+- intro.md: TLS described as a "three way handshake" and as using a public key to encrypt a secret key; translated faithfully (the TCP handshake is a different thing, and modern TLS differs). Possibly technically loose.
+- intro.md: Step 4 of "what happens" says TCP three way handshake "verifies connection"; kept.
+- intro.md: "The user ID of the user who identifies" for `client_id` (it actually identifies the client app, not the user); translated faithfully.
+- intro.md: "The signature is encrypted with a secret" (JWT signatures are HMAC/signed, not encrypted); kept as written.
+- intro.md: claim that "cookies can't be used with APIs" and "HTA can bypass a browser FW" kept as written; both are doubtful/loose.
+- intro.md: PUT example (offline to online on login) kept as the author's illustration.
+- intro.md: OAuth bullet "SERVICE PROVIDER - API the entity that enables this integration, an application or site through which" is a garbled sentence in the source; translated literally.
+- intro.md: "ticket" (OAuth token/code) kept as "ticket". Mentions "the example shows..." for HTA, but no example is in the source.
+- intro.md: "MFA ... pressing a finger ... to a terminal" kept.
+- web-enumeration/nmap/index.md and step-by-step-nmap.md: many command blocks are missing in the source (sentence ends with a colon, nothing follows); kept each with an HTML comment. Step 7's four numbered items also have no commands.
+- nmap/index.md: pages lack Draft banner since they have real content; not outline-only.
+- automated-recon/index.md: source is a combined page that repeats Wappalyzer, Gobuster, WPScan, Nikto, plus Nuclei (no separate page) and Amass; translated all of it. It lacks the Nikto flags list and ffuf that the separate pages have; did not merge.
+- automated-recon/index.md and gobuster.md: Hebrew "שקופית" (slide) for the certificate/unencrypted-connection warning; translated as "page". Flags are "-x" and "-k" (source wrote them as "x-" and "k-"); wrote as -x and -k.
+- gobuster: "rockyou ... the biggest wordlist" kept as written (it is a password list, not a directory list).
+- automated-recon/amass.md: source has image of the command where a command would be; kept the image.
+- ffuf-fuzzers.md: title overridden by task item "FFUF (Fuzzers)" (source H1 was "FFUZERS (FFUF)").
+- tools-working-with-web.md: title from task item ("Tools: Working with Web"); source H1 was "Tools - Working w/ WEB".
+- cloud/index.md: source table had flattened cells (name / purpose / example) and was rebuilt as a 3-column Markdown table.
+- cloud/index.md: "Risks in the cloud" lead-in "Now that we understood the types... how it's built" is followed by risks, not structure; kept.
+- cloud/lambda.md: "memory from 128MB to 2GB" kept as written (AWS now allows up to 10GB). Removed GitBook file widget junk ("838KB", "Open"), kept the .docx link.
+- kubernetes-and-containers/index.md: source H1 "Cubernetes" typo; title "Kubernetes & Containers" from task.
