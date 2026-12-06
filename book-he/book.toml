@@ -1,0 +1,17 @@
+[book]
+title = "מאפס ל-100 לבובו"
+authors = ["Sophia Shwajkowski"]
+language = "he"
+text-direction = "rtl"
+src = "src"
+
+[build]
+build-dir = "../book/book/he"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "light"
+additional-css = ["theme/girly.css", "theme/rtl.css"]
+additional-js = ["theme/checklist.js", "theme/lang-switch.js"]
+site-url = "/cyber-notes-en/he/"
+git-repository-url = "https://github.com/ss0phxss/cyber-notes-en"

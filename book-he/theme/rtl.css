@@ -1,0 +1,11 @@
+/* Hebrew edition: right-to-left layout, code stays left-to-right */
+.content main { text-align: right; }
+pre, pre code, code, .hljs { direction: ltr; text-align: left; }
+.content table { direction: rtl; }
+.content table td:nth-child(2) { white-space: normal; }
+.sidebar { border-right: 0; border-left: 3px dotted var(--accent2); }
+body::after { right: auto; left: 18px; }
+h1::after { content: " 🐱"; }
+blockquote { border-inline-start: 8px solid var(--quote-border); }
+.content li:has(> input[type="checkbox"]) { margin-left: 0; margin-right: -1.2em; }
+.content table, .content pre { text-align: initial; }

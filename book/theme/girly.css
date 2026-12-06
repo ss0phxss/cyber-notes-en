@@ -185,3 +185,30 @@ input[type="checkbox"] { accent-color: var(--accent); width: 1.15em; height: 1.1
 .content table td:nth-child(2) { white-space: nowrap; }
 .content li:has(> input[type="checkbox"]) { list-style: none; margin-left: -1.2em; }
 .content li:has(> input[type="checkbox"])::marker { content: ""; }
+
+/* language links */
+.lang-footer { text-align: center; margin: 3.5em 0 1em; }
+.lang-footer a {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff !important;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(255, 79, 160, 0.35);
+}
+.lang-footer a:hover { background: var(--accent2); }
+.lang-top {
+  display: inline-block;
+  padding: 2px 10px;
+  margin: 0 6px;
+  border: 2px solid var(--accent2);
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85em;
+  line-height: 1.6;
+  color: var(--accent) !important;
+  text-decoration: none;
+}
+.lang-top:hover { background: var(--theme-hover); }
