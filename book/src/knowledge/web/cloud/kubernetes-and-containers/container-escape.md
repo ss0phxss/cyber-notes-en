@@ -2,24 +2,16 @@
 
 > **Lab and CTF use only.** Everything on this page is for machines you own or are explicitly allowed to test: your own VM, CTFs, HackTheBox and TryHackMe rooms. Never run any of it against a system you don't have permission for.
 
-## The big idea (no jargon)
+## Overview
 
-Picture an apartment building.
+A container is a normal Linux process with a restricted view of the host. It is **not** a VM. A **container escape** means getting out of those restrictions and reaching the host, or other containers' resources.
 
-- The **building** is the computer. That's the **host**.
-- Each **apartment** is a **container**.
-- Every apartment has walls and a locked door, so you can't see into your neighbor's place or walk into the building's control room.
+There are two ways it happens:
 
-A **container escape** means getting out of your apartment and into the control room.
+1. **Misconfiguration** (by far the most common): the container was started with settings that remove or bypass its isolation. This is what we practice here.
+2. **A software vulnerability** (CVE) in the runtime or the kernel: rarer and more advanced.
 
-It can happen in two ways:
-
-1. **The builder left the door unlocked.** That's a misconfiguration. It is by far the most common way, and it's what we practice here.
-2. **There's a crack in the wall.** That's a bug in the software (a CVE). It's rarer and more advanced.
-
-So the real skill is **checking whether the door is locked**.
-
-A container is just a normal Linux process with a restricted view of the host. It is **not** a VM. Escaping means getting out of those restrictions, and reaching the host or other containers' resources.
+So the first skill is **checking how the container was configured**.
 
 ---
 
@@ -78,9 +70,9 @@ On a Mac, **Docker Desktop runs containers inside a hidden Linux VM**. When we "
 
 Open Docker Desktop and wait until the whale icon says "running".
 
-> **Go one tiny step at a time.** Run each command yourself, look at the output, and only then read on. Errors teach the most.
+> **Work through the steps in order.** Run each command yourself, check the output, and only then read on. Errors are useful: read them.
 
-### Step 1: walk into an apartment
+### Step 1: start a container
 
 ```bash
 docker run --rm -it alpine:3.20 sh
@@ -92,20 +84,20 @@ Your prompt changes to something like `/ #`. You're inside a container. Type:
 whoami
 ```
 
-It says `root`. That sounds scary, but inside the apartment you are the boss of the apartment only. The walls still hold, and that's what we're testing. Type `exit` to leave.
+It says `root`. That sounds alarming, but root inside the container is not root on the host as long as the isolation holds, and that isolation is what we are testing. Type `exit` to leave.
 
-### Step 2: look out the window
+### Step 2: inspect the devices
 
-A locked apartment has only a few windows. In Linux the "windows" are the files in `/dev`, which is the computer's hardware.
+`/dev` lists the hardware devices a container can see. A default container gets only a minimal set of pseudo-devices.
 
 ```bash
 docker run --rm -it alpine:3.20 sh
 ls /dev
 ```
 
-You'll see about 15 boring names like `null`, `random` and `tty`: windows facing a brick wall. Remember how short that list is, then `exit`.
+You'll see about 15 harmless entries such as `null`, `random` and `tty`. Remember how short that list is, then `exit`.
 
-### Step 3: the unlocked apartment
+### Step 3: privileged mode
 
 Now the same command with one extra word, `--privileged`:
 
@@ -114,7 +106,7 @@ docker run --rm -it --privileged alpine:3.20 sh
 ls /dev
 ```
 
-This time the list is huge, with hundreds of names. Look for `vda`, `vda1` and `vdb` near the end. Those are the building's actual hard drives, and your apartment can see them.
+This time the list is huge, with hundreds of entries. Look for `vda`, `vda1` and `vdb` near the end. Those are the host's actual block devices, now visible inside the container.
 
 ### Step 4: compare the "locks"
 
@@ -154,11 +146,9 @@ Now the important part: run the same commands in a container **without** `--priv
 
 ### Lab B: the Docker socket escape
 
-Back to the apartment building. The Docker socket is the **building manager's intercom**. Whoever holds it can say "build me a new apartment, and put the whole building's basement inside it." The manager obeys every request and never asks who is calling.
+The Docker socket is the API endpoint of the Docker daemon, which runs as root on the host. Anyone who can write to it can instruct the daemon to start any container, including one with the host's root filesystem mounted. The daemon does not authorize individual callers.
 
-If someone leaves the intercom in your apartment, you don't break any walls. You just ask.
-
-Build the apartment with the intercom left inside:
+Start a container with the socket mounted:
 
 ```bash
 docker run --rm -it -v /var/run/docker.sock:/var/run/docker.sock alpine:3.20 sh
@@ -170,7 +160,7 @@ The `-v ... docker.sock` part is the mistake. Check it's there:
 ls -l /var/run/docker.sock
 ```
 
-You should see a line starting with `srw-rw----`. The leading `s` means it's a socket, the intercom. Stay inside, and ask the manager for a new container that owns the whole host:
+You should see a line starting with `srw-rw----`. The leading `s` means it's a socket. Stay inside, and ask the daemon for a new container that mounts the whole host filesystem:
 
 ```bash
 apk add --no-cache docker-cli
