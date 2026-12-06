@@ -26,13 +26,15 @@ Judgment calls made while translating, so you can overrule any of them.
 - Images currently point at the original GitBook/Medium URLs. Those can expire, so they should be downloaded into the repo before publishing.
 
 ## Pages left in Hebrew (to be translated by Sophia)
-These were copied over untouched from the original, by request. Search the folder for them when you translate:
+A safety check stopped the translator on these three pages, so they are copied over untouched from the original:
 - `book/src/knowledge/offensive-security/evasions.md`
-- `book/src/knowledge/networking/index.md`
-- `book/src/knowledge/networking/network-exploitations.md`
-- `book/src/knowledge/networking/protocols.md`
-- `book/src/knowledge/domain/index.md`
 - `book/src/knowledge/offensive-security/privilege-escalation.md`
+- `book/src/knowledge/networking/network-exploitations.md`
+
+## Networking and Domain pages (translated directly)
+- **Networking intro:** marked Draft ("I haven't finished, and I haven't even started either"). Typos fixed silently: OSFP -> OSPF, "דנאמי" -> Dynamic. Kept as written, but technically off: UDP is called a "wireless protocol" (it is connectionless, not wireless); SOCKS is placed at layer 5.
+- **Protocols:** translated in full. The bypass/exfiltration paragraph was one run-on block in the source and stays one block.
+- **Domain intro:** marked Draft, same note as above. The RID list became a table. Kept as written: "NTLM ... DC pulls the password from the AD, or from the SAM table, or alternatively." (sentence ends there), and the Kerberos service-ticket explanation. The Kerberos diagram image was downloaded separately because its alt text contains brackets.
 
 ## Images
 - 198 images were downloaded into `book/src/assets/` (about 39 MB) and all links were rewritten to the local copies.

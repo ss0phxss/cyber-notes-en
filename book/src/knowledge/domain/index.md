@@ -1,266 +1,250 @@
 # Domain
 
-לא סיימתיי ולא התחלתי גם
+> **Draft.** This page is unfinished in the original ("I haven't finished, and I haven't even started either"); it is translated as written.
 
-מבנה:
+Structure:
 
-מה מרכיב את הדומיין?
+What is a domain made of?
 
-הדומיין – מבנה רשת, המורכב מאוסף מחשבים, שרתים ושירותים שמחוברים ביניהם בצורה לוגית, מתקשרים זה בין זה ומנוהלים על ידיי יישות מרכזית (DC).
+A domain is a network structure made of a collection of computers, servers and services that are connected to each other logically, communicate with each other, and are managed by a central entity (the DC).
 
-הדומיין מורכב מדברים הבאים בדרך כלל:
+A domain is usually made of the following things:
 
-DC – domain controller – שרת האחראי על ניהול הדומיין, אימות משתמשים, ניהול אובייקטים ומדיניות. זהו השרת הראשי שמבצע פעולות לצורך ניהול ה-AD.
+**DC** - domain controller - the server responsible for managing the domain, authenticating users, and managing objects and policy. It's the main server that performs the actions needed to manage the AD.
 
-AD – active directory – שירות של מייקרוסופט שתפקידו הראשי לאשר אימות והזדהות בסביבת הדומיין, תוך ניהול מרכזי של כל ההתקנים והמשתמשים בדומיין.
+**AD** - active directory - a Microsoft service whose main role is to approve authentication and identification in the domain environment, while centrally managing all the devices and users in the domain.
 
-ntds.dit – מסד נתונים של AD, יושב על גבי DC ומטרתו לשמור מידע על משתמשים, קבוצות, אובייקטים ועוד...
+**ntds.dit** - the AD's database. It sits on the DC, and its purpose is to store information about users, groups, objects and more...
 
-sOU – organizational units – יחידות לוגיות שמארגנות ומאגדות אובייקטים. יעיל בהחלת GPO.
+**OUs** - organizational units - logical units that organize and group objects. Useful for applying GPOs.
 
-GPO – group policy objects – מדיניות שמוחלת על משתמשים, קבוצות ואובייקטים בדומיין בעדי לנהל אותם ואת אבטחתם. (מדיניות סיסמאות, חסימת גישה, התקנת תוכנות)
+**GPO** - group policy objects - policy that is applied to users, groups and objects in the domain in order to manage them and their security (password policy, access blocking, software installation).
 
-DNS – שירות שמתרגם שמות מחשב לכתובות IP, כדי לאפשר תקשורת בין אובייקטים בדומיין.
+**DNS** - a service that translates computer names to IP addresses, to enable communication between objects in the domain.
 
-עמדות קצה – מחשבים, שרתים, מדפסות, שיתופים. כל אלה מנוהלים על ידי ה-DC.
+**End stations** - computers, servers, printers, shares. All of these are managed by the DC.
 
 ![](../../assets/2f089197f98f.png)
 
-מה תפקידו של הDC בדומיין??
+What is the DC's role in the domain??
 
-אני אתייחס לדומיין של סביבה ווינדוס-ית.
+I'll be referring to a domain of a Windows environment.
 
-קודם כל בהגדרה – DC הוא שרת שעליו מותקנת מערכת הפעלה WINDOWS SERVER ומותקן עליו שירות ACTIVE DIRECTORY.
+First of all, by definition: a DC is a server with the WINDOWS SERVER operating system installed on it, and the ACTIVE DIRECTORY service installed on it.
 
-תפקידו של ה-DC בדומיין הוא להוות שרת שמקשיח גישה לדומיין באמצעות תהליך התאמתות וההזדהות שהוא מנהל (and kerberos NTLM).
+The DC's role in the domain is to be a server that hardens access to the domain through the matching and authentication process that it manages (Kerberos and NTLM).
 
-ה-DC יהיה מורכב בדרך כלל מכמה דברים:
+The DC will usually be made of several things:
 
-מערכת הפעלה – בדרך כלל WINDOWS, אך יכול להיות גם שימוש ב-LINUX.
+Operating system - usually WINDOWS, but LINUX can be used too.
 
-שירות LDAP – פרוטוקול המאפשר גישה לאובייקטים בדומיין.
+LDAP service - a protocol that allows access to objects in the domain.
 
-שירות זמנים – NTP (כדי לוודא שכל העמדות ברשת מסונכרנות מבחינת הזמן).
+Time service - NTP (to make sure all the stations in the network are synchronized in terms of time).
 
-שירות אימות – KERBEROS or NTLM.
+Authentication service - KERBEROS or NTLM.
 
-שירות DNS – תרגום שמות מחשב ל-IP.
+DNS service - translating computer names to IPs.
 
-שירות לניהול מפתחות הצפנה – OPENSSL\AD CERTIFICATE CERVICE.
+Encryption key management service - OPENSSL / AD CERTIFICATE SERVICE.
 
-כל המרכיבים האלה מאפשרים ל-DC לנהל את הדומיין והרשת שבה הוא יושב.
+All of these components let the DC manage the domain and the network it sits in.
 
-מה זה רפליקציה של ה-DC?
+What is DC replication?
 
-מצב שבו אם קיימים מספר DC-ים בדומיין, מה שקורה במידה ויכולים להיות עומסים על הדומיין ולכן צריך ניהול חכם של משאבים, באמצעות CLUSTERS לדוגמא. ה-DC-ים צריכים לעדכן אחד את השני במידה שיש בהם, כמו מידה שמתעדכן על אחד המשתמשים, כדי למנוע חוסר תאימות. לתהליך הזה קוראים רפליקציה.
+A situation where, if there are several DCs in the domain, there may be load on the domain, so resources need to be managed smartly, using CLUSTERS for example. The DCs need to update one another, if there are several of them, for example when something is updated about one of the users, in order to prevent inconsistency. This process is called replication.
 
-מולטי-מאסטר זו רפליקציה שבה ה-DC מעדכן מידע והשינויים משוכפלים אצל DC-ים אחרים. זה מתבצע באמצעות קישורים אוטומטיים שמנהלים את הרפליקציה (KCC).
+Multi-master is a replication where the DC updates information and the changes are replicated to the other DCs. This is done through automatic links that manage the replication (KCC).
 
-הרפליקציה מתעדכנת בטווחי זמן שונים, בהתאם לסוג הרפליקציה.
+Replication is updated at different intervals, depending on the type of replication.
 
-INTRASITE – רפליקציה באותו אתר מתבצעת כל כמה שניות.
+INTRASITE - replication within the same site happens every few seconds.
 
-INTERSITE – רפליקציה בין אתרים שונים מתבצעת כל כמה זמן מוגדר.
+INTERSITE - replication between different sites happens every set amount of time.
 
-SYSVOL – רפליקציית קבצי GPO ומדיניות אבטחה בין כל האובייקטים בדומיין וה-DC-ים.
+SYSVOL - replication of GPO files and security policy among all the objects in the domain and the DCs.
 
-מה קורה כשיש התנגשות בין המידע?
+What happens when there's a conflict between the information?
 
-USN – תהליך שמשווה בין החותמות זמן על השינויים, כדי לוודא מה השינוי העדכני ביותר.
+USN - a process that compares the timestamps of the changes, to make sure which change is the most recent.
 
-איך עמדת קצה מתחברת לדומיין?
+How does an end station join the domain?
 
-כאשר נרצה להוסיף עמדה לדומיין, היא קודם תתחבר לרשת הדומיין פיזית. לאחר מכן תוגדר לה כתובת IP, מוגדר לה DNS (דרך הגישה הראשונה ל-DC), יוגדר עבורה השם מחשב שיורכב מהשם משתמש ולאחריו שם דומיין. דבר זה יאפשר לסנכרן את המחשב עם ה-AD.
+When we want to add a station to the domain, it first connects physically to the domain network. Then it's assigned an IP address, a DNS is set for it (the first way to reach the DC), and a computer name is set for it, made of the username followed by the domain name. This allows syncing the computer with the AD.
 
-לאחר מכן בכל פעם שהמחשב ינסה לגשת למשאב כלשהו, הוא ייגש ל-DC עם הפרטים שלו ויבקש גישה, דבר זה קורה באמצעות טכנולוגיות אימות NTLM או KERBEROS.
+After that, every time the computer tries to access some resource, it will go to the DC with its details and ask for access. This happens through the NTLM or KERBEROS authentication technologies.
 
-איך עובד תהליך האימות NTLM?
+How does the NTLM authentication process work?
 
-תהליך האימות בדומיין באמצעות ה-NTLM מתבצע בשלושה שלבים:
+Authentication in the domain with NTLM takes place in three steps:
 
-המשתמש יוזם תקשורת מול שרת שהוא צריך להתאמת איתו, ולקבל ממנו שירות.
+The user initiates communication with a server it needs to authenticate with, and to receive a service from.
 
-השרת מחזיר למשתמש CHALLENGE - מספר רנדומלי שמורכב מ-8 בייטים.
+The server returns a CHALLENGE to the user: a random number made of 8 bytes.
 
-המשתמש מבצע מצפין את ה"אתגר" עם הסיסמת NTLM שלו ושולח לשרת.
+The user encrypts the "challenge" with its NTLM password and sends it to the server.
 
-ה-NTLM HASH נראה בצורה הבאה במעבר ברשת, הוא בעצם ENCODED UTF-16 ו-HASHED MD4
+The NTLM HASH looks like this when it passes over the network. It's actually ENCODED UTF-16 and HASHED MD4:
 Administrator::DOMAIN:500:aad3b435b51404eeaad3b435b51404ee:32ed87bdb5fdc5e9cba88547376818d4:::
 
-השרת מקבל את התגובה של המשתמש ופונה ל-DC.
+The server receives the user's response and turns to the DC.
 
-ה-DC מושך את הסיסמת NTLM של המשתמש מה-AD, או מטבלת ,SAM או לחילופין.
+The DC pulls the user's NTLM password from the AD, or from the SAM table, or alternatively.
 
-ה-DC מבצע את ההצפנה כדי לקבל את התשובה הצפויה מהמשתמש.
+The DC performs the encryption in order to get the response it expects from the user.
 
-השרת משווה בין שתי התוצאות.
+The server compares the two results.
 
 ![](../../assets/6d02699d032f.png)
 
-ה-NTLM HASH נקרא NT, אך בנוסף ישנו LM HASH, אשר נחשב לישן מאוד ולא מאובטח.
+The NTLM HASH is called NT, but in addition there is an LM HASH, which is considered very old and insecure.
 
 SAM
 
-טבלת SAM אוגרת מידע עבור התחברויות לוקאליות בדומיין.
+The SAM table stores information for local logins in the domain.
 
-לכאורה זו טבלה, בפועל מדובר ב-DB שבו מערכות WINDOWS שומרות מידע על חשבונות משתמשים מקומיים, האשים של סיסמאות ופרטים אחרים.
+It seems like a table, but in practice it's a DB where WINDOWS systems store information about local user accounts, password hashes and other details.
 
-הקובץ הזה נמצא בנתיב C:\Windows\System32\config\SAM
+This file is located at the path `C:\Windows\System32\config\SAM`
 
-הוא נעול לגישה עבור משתמשים רגילים, אך נגיש עם משתמש SYSTEM.
+It's locked for regular users, but accessible with the SYSTEM user.
 
 ![](../../assets/7e8b6f7d4f36.png)
 
-ה-SAM מכיל בו שם משתמש, SID, סיסמה מוצפנת או NTLM HASH, מצב חשבון ועוד הרבה מאוד תכונות כאלה ואחרות.
+The SAM contains a username, SID, encrypted password or NTLM HASH, account state, and lots and lots of other properties like these.
 
-מזהה SID הוא מזהה ייחודי של ווינדוס לאובייקטים בדומיין, הוא מכיל בו מידע ספציפי על כל משתמש ומחלק אותם לקבוצות.
+A SID is a unique Windows identifier for objects in the domain. It contains specific information about each user and divides them into groups.
 
-S-1-5-21-3623811015-3361044348-30300820-500
+`S-1-5-21-3623811015-3361044348-30300820-500`
 
-מה שבעיקר מעניין אותנו זה החלק האחרון, שבעצם מזהה את הסוג משתמש, נקרא RID.
+What mainly interests us is the last part, which identifies the type of user, called the RID.
 
-RID
-
-משמעות
-
-500
-
-Administrator
-
-501
-
-Guest
-
-512
-
-Domain Admins group
-
-513
-
-Domain Users group
-
-1000+
-
-משתמש רגיל שנוצר
+| RID | Meaning |
+|---|---|
+| 500 | Administrator |
+| 501 | Guest |
+| 512 | Domain Admins group |
+| 513 | Domain Users group |
+| 1000+ | A regular user that was created |
 
 KERBEROS:
 
-פרוטוקול אימות,
+An authentication protocol.
 
-ברגע ההתחברות לדומיין, מחשב ייגש ל-DC ויבקש ממנו טיקט. טיקט זה כולל בתוכו מידע על המשתמש ואת הזמן הנוכחי, מוצפן עם הסיסמה של המשתמש. הטיקט הזה בסופו של דבר יאפשר למשתמש שעל המחשב לבקש מה-DC גישה לשירותים מסויימים בדומיין, במידע וה-DC יזהה את הטיקט כלגיטימי, הוא יעניק לו גישה למשאבים המבוקשים.
+At the moment of logging in to the domain, a computer goes to the DC and asks it for a ticket. This ticket contains information about the user and the current time, encrypted with the user's password. In the end this ticket lets the user on the computer ask the DC for access to certain services in the domain, and if the DC recognizes the ticket as legitimate, it grants access to the requested resources.
 
-אם נסתכל ״מרחוק״ על הפרוטקול, מה שקורה זה שברגע שהמשתמש מקבל את הטיקט מה-DC, הוא יכול לבקש ממנו טיקט מיוחד הנקרא ״סרוויס טיקט״, בכדי לגשת לשירותים שונים. ה-DC, לא משנה מה, ייתן את לו את הסרוויס טיקט, מהסיבה הפשוטה שהוא לא זה שמוודא אם יש למשתמש אפשרות לגשת לשירות הזה, או לא, מי שמוודא אם המשתמש מורשה לגשת לשירות מסויים, זה השירות עצמו. אז נחזור לענייננו, המשתמש ניגש עם הסרוויס טיקט לשירות ומבקש ממנו גישה, השירות מוודא הרשאות ומחזיר תשובה.
+If we look at the protocol "from a distance", what happens is that once the user gets the ticket from the DC, they can ask it for a special ticket called a "service ticket", in order to access various services. The DC, no matter what, will give them the service ticket, for the simple reason that it isn't the one that verifies whether the user is able to access this service or not. The one that verifies whether the user is authorized to access a certain service is the service itself. So, back to the point: the user goes to the service with the service ticket and asks it for access, the service verifies permissions and returns a response.
 
-מהו krbtgt?
+What is krbtgt?
 
-משתמש דיפולטי ב-AD, שנוצר יחד איתו. מטרתו לאמת טיקטים שנוצרים בתהליך הקרברוס ולהוות משתמש של KDC (key destribution center). ה-KDC הוא הגוף בדומיין שאחראי לאמת משתמשים ולמסור להם טיקטים.
+A default user in the AD, created together with it. Its purpose is to authenticate tickets created in the Kerberos process and to act as the user of the KDC (key distribution center). The KDC is the entity in the domain that is responsible for authenticating users and handing them tickets.
 
-המשתמש הזה הוא הסרוויס שיהיה כלול תמיד ב-TGT שנשלחים כי הוא מעין סרוויס דיפולטי.
+This user is the service that will always be included in the TGTs that are sent, because it's a kind of default service.
 
-אנחנו נתייחס ל-DC כ-KDC כדי לפשט את ההסבר, אבל בכללי הוא החלק בדומיין שמבצע את כל תהליך הקרברוס.
+We'll treat the DC as the KDC to simplify the explanation, but in general it's the part of the domain that performs the entire Kerberos process.
 
-עכשיו נסתכל על כל התהליך מקרוב.
+Now let's look at the whole process up close.
 
-1. המשתמש מתאמת מול ה-DC, הוא עושה זאת באמצעות שליחת מידע יבש על המשתמש וחותמת הזמן המוצפנת עם הסיסמת משתמש.
-2. ה-DC מחזיר למשתמש טיקט (TGT) שיהיה מוצפן באמצעות סיסמת krbtgt ו-session key (מחרוזת רנדומלית המוצפנת באמצעות סיסמת משתמש). הטיקט יכלול בו את ההרשאות של המשתמש, תפוגת הטיקט ושם משתמש.
-3. כשהמשתמש ירצה לבקש מה-DC סרוויס טיקט (TGS) לשירות מסויים, הוא ישלח לו את הטיקט (TGT) ומידע (חותמת זמן ועוד) שיהיה מוצפן עם ה-session key.
-4. ה-DC ישלח למשתמש את הסרוויס טיקט לשירות המבוקש, שיהיה מוצפן על ידי סיסמת השירות (לכל שירות יש את ה-service principle name שכולל בו את ה-service account password) ויחד עם זה את ה-session key החדש, שיהיה מוצפן עם ה-session key הראשון.
-5. המשתמש שולח את הסרוויס טיקט ומידע שיוצפן עם ה-session key השני, לשירות הרצוי.
-6. השירות הרצוי יפענח את ההצפנה באמצעות windows api מיוחד ויוודא כך את הטיקט. אם הוא מאומת, השירות יאפשר את הגישה לשירות.
+1. The user authenticates against the DC. They do it by sending plain information about the user and a timestamp encrypted with the user's password.
+2. The DC returns to the user a ticket (TGT) that will be encrypted with the krbtgt password and a session key (a random string encrypted with the user's password). The ticket will include the user's permissions, the ticket's expiry and the username.
+3. When the user wants to ask the DC for a service ticket (TGS) for a certain service, they send it the ticket (TGT) and information (a timestamp and more) that will be encrypted with the session key.
+4. The DC will send the user the service ticket for the requested service, which will be encrypted with the service's password (every service has its service principal name, which includes the service account password), and along with it the new session key, which will be encrypted with the first session key.
+5. The user sends the service ticket and information that will be encrypted with the second session key, to the desired service.
+6. The desired service will decrypt it using a special Windows API and so verify the ticket. If it's verified, the service will allow access to the service.
 
-התהליך נעשה בשלבים הבאים:
+The process takes place in the following steps:
 
-![MS-KILE]: Kerberos Network Authentication Service (V5) Synopsis | Microsoft  Learn](https://688383584-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FeQ8eNIbyfo5XQ28ydUNK%2Fuploads%2F15mHeR8R3EYHxFwubv3d%2FMS-KILE%5D%3A%20Kerberos%20Network%20Authentication%20Service%20(V5)%20Synopsis%20%7C%20Microsoft%20%20Learn?alt=media&token=09cf2836-141c-4e68-ac9f-6606bfa9c169)
+![MS-KILE: Kerberos Network Authentication Service (V5) Synopsis, Microsoft Learn](../../assets/574651353e35.png)
 
-איך ניתן לעקוף שימוש ב-KERBEROS?
+How can the use of KERBEROS be bypassed?
 
-הפרוטוקול לא יתאמת באמצעות KERBEROS, אלא באמצעות NTLM. מדוע זה קורה?
+The protocol will not authenticate using KERBEROS, but using NTLM. Why does this happen?
 
-אחד הדברים החשובים לזכור הוא שאף שתהליך הקרברוס יכול להיות התהליך אימות המוגדר ברשת, במידה ומי שינסה להתאמת מול ה-DC יעשה זאת לא באמצעות ה-hostname שלו, אלא באמצעות כתובת IP, ההתאמתות תתבצע עם NTLM בהכרח.
+One of the important things to remember is that even though the Kerberos process may be the authentication process defined in the network, if whoever tries to authenticate against the DC does so not with its hostname but with an IP address, the authentication will necessarily be done with NTLM.
 
-איך ניתן לנצל את ה pre authentication enabled?
+How can pre-authentication enabled be exploited?
 
-תהליך ה-pre authentication מוודא שמשתמש מחזיק באמת בסיסמה שאיתה הוא מנסה להתאמת.
+The pre-authentication process verifies that a user really holds the password they're trying to authenticate with.
 
-המשתמש שולח בקשה ל-TGT בתהליך ה-AS-REQ. ה-KDC מבקש מהמשתמש את ה-TIMESTAMP ביחד עם המפתח של המשתמש (עשוי מהאש של הסיסמה בדר''כ).
+The user sends a request for a TGT in the AS-REQ process. The KDC asks the user for the TIMESTAMP together with the user's key (usually made from the hash of the password).
 
-ישנם מקרים בהם בדומיין מוגדרת אפשרות לוותר על ה-PREAUTHENTICATION, מה שמאפשר לשלוח בקשות AS-REQ עבור אותו משתמש, בלי להזדהות עם הסיסמה. ה-DC לא יבצע אימות, וישלח את ה-KEY המתבקש, או ה-NTLM HASH.
+There are cases where the domain is configured to waive PREAUTHENTICATION, which makes it possible to send AS-REQ requests for that user without identifying with the password. The DC won't perform authentication, and will send the requested KEY, or the NTLM HASH.
 
-כחלק מהמיסקונפיגורציה הזו ניתן לבצע מתקפת AS-REP ROASTING.
+As part of this misconfiguration, an AS-REP ROASTING attack can be carried out.
 
-חשוב לשים לב, הטיקטים שמתקבלים מה-DC כוללים בהם מידע בפורמט מסויים, מה שמאפשר לנצל את זה במידה ונצליח להשיג גישה לא מורשה (או פשוט מבקש מה-DC, לול) לאחד הטיקטים, שכאמור, מוצפנים עם סיסמת משתמש/סיסמת שירות,.ניתן לנסות לפענח את הסיסמה עם שימוש בכלים לפריצת סיסמאות כמו HASHCAT וכדומה.
+It's important to note that the tickets received from the DC include information in a certain format, which allows exploiting this if we manage to get unauthorized access (or simply ask the DC for it, lol) to one of the tickets, which, as mentioned, are encrypted with a user password/service password. You can try to crack the password using password-cracking tools like HASHCAT and the like.
 
-במידה ומדובר בשירותים דיפולטיים של WINDOWS, המשתמש שעם סיסמתו הסרוויס טיקט יהיה מוצפן הוא computer account בשם "HOST", משתמש מובנה בתוך מערכת ההפעלה, הסיסמה שלו מאוד מסובכת ובייסיקלי מתאפסת כל 30 ימים, לכן היא פחות רלוונטית לתקיפות כמו ברוט פורס.
+In the case of Windows' default services, the user whose password the service ticket will be encrypted with is a computer account named "HOST", a built-in user inside the operating system. Its password is very complicated and basically gets reset every 30 days, so it's less relevant for attacks like brute force.
 
-יש עוד משתמש דיפולטי בשם MSA שיכול להתנהג כמו computer account ולאפשר גישה קצת קלילה יותר, אבל כמובן גם סיסמתו מתאפסת כל 30 ימים.
+There's another default user called MSA that can behave like a computer account and allow slightly easier access, but of course its password also gets reset every 30 days.
 
-מהו GSSAPI?
+What is GSSAPI?
 
-ממשק API כללי המאפשר לתוכנות להשתמש בפרוטוקול קרברוס, מבלי לבצע פעולות נוספות.
+A general API that lets programs use the Kerberos protocol without performing additional operations.
 
-מהו SPN?
+What is an SPN?
 
-ה-SPN, או ה-SERVICE PRINCIPAL NAME הוא השם המזהה שמחבר בין שירות שרץ במערכת לבין חשבון AD שמריץ אותו. לכל שירות בדומיין יש SPN ייחודי, כך הקרברוס יידע לאיזה שירות מנסים לגשת, מי מריץ אותו והוא גם כן מכניס את ה-SPN אל תוך ה-TGS.
+The SPN, or SERVICE PRINCIPAL NAME, is the identifying name that connects a service running in the system to the AD account that runs it. Every service in the domain has a unique SPN, so Kerberos knows which service is being accessed and who runs it, and it also inserts the SPN into the TGS.
 
-בעצם חשבון שירות הוא החשבון ב-AD שמשויך לשירות כלשהו, החשבון הזה רץ עם הסיסמה שלו, ויש לו הרשאות מסויימות.
+In effect, a service account is the account in the AD that is associated with some service. This account runs with its own password, and has certain permissions.
 
-ה-SPN הוא המזהה הייחודי שנרשם על חשבון שירות ומציין בדיוק איזה שירות הוא מספק, לדוגמא MSSQLSvc/sql.corp.local:1433.
+The SPN is the unique identifier registered on a service account that states exactly which service it provides, for example `MSSQLSvc/sql.corp.local:1433`.
 
 LLMNR:
 
-פרוטוקול LLMNR של ווינדוס מאפשר למחשב לשאול את הרשת מה ה-IP של שם מחשב מסויים. הוא בעצם מחליף את תהליך ה-DNS, כשאין ממנו תגובה. משתמש בפורט 5355.
+Windows' LLMNR protocol lets a computer ask the network what the IP of a certain computer name is. It basically replaces the DNS process when there's no response from it. It uses port 5355.
 
 NETBIOS:
 
-פרוטוקול יותר ישן שמבצע זיהוי שמות גם כן. לא משומש הרבה מאוד זמן, במערכות מעל WINDOWS 95.
+An older protocol that also performs name resolution. It hasn't been used for a very long time, in systems above WINDOWS 95.
 
-בעצם כאשר מדובר באירוע, שבו ברשת לא מצליחים למצוא באמצעות ה-DNS את ה-IP ששייך לשם מחשב, העמדת קצה מפיצה שאלה ברשת - מי זה השם מחשב הזה. כל מחשב ברשת יכול לענות על השאלה הזו.
+Basically, when there's an event where the network can't find, using the DNS, the IP that belongs to a computer name, the end station spreads a question on the network: who is this computer name. Any computer on the network can answer this question.
 
-במקרים מסויימים הדבר הזה יכול להועיל, אך ברובם - מנוצל.
+In some cases this can be useful, but in most of them it gets exploited.
 
-במידה ואנחנו נמצאים ברשת פנימית (LAN\WAN), נרצה להאזין לתעבורה שעוברת.
+If we're in an internal network (LAN / WAN), we'll want to listen to the traffic passing through.
 
-כאשר אחד המשתמשים יקליד שם מחשב בצורה לא נכונה, עם טעות כתיב לדוגמא, לצורך קבלת שירות כלשהו ממנו, ה-DNS לא יוכל למצוא את ה-IP (כי הוא לא קיים), וכך כל מחשב ברשת יכול לענות שהינו המחשב המדובר. כאשר הלקוח שהתבלבל ינסה לאמת את עצמו מול שרת התוקף, הוא ישלח לו את ה-NTLM HASH שלו, מה שנתון לניצול.
+When one of the users types a computer name incorrectly, with a spelling mistake for example, in order to get some service from it, the DNS won't be able to find the IP (because it doesn't exist), and so any computer on the network can answer that it is the computer in question. When the confused client tries to authenticate itself against the attacker's server, it will send it its NTLM HASH, which is open to exploitation.
 
 LSASS:
 
-תהליך במערכות ווינדוס שאחראי על אימות משתמשים (לוגין), שמירת פרטים בזיכרון וניהול GPO, טיפול בפרוטוקולי אימות כמו NTLM ו-KERBEROS.
+A process in Windows systems that is responsible for authenticating users (login), keeping details in memory and managing GPO, and handling authentication protocols like NTLM and KERBEROS.
 
-בעצם בכל מחשב, ה-LSASS שומר בזיכרון את הפרטים של אותם המשתמשים שהיו מחוברים אליו. לפעמים אפילו עם סיסמאות חשופות, HASHים, וטיקטים של קרברוס.
+Basically, on every computer, LSASS keeps in memory the details of the users who were connected to it. Sometimes even with exposed passwords, HASHes, and Kerberos tickets.
 
-השגת LSASS:
+Getting LSASS:
 
-- השגת שליטה במחשב ווינדוס ברשת
-- יצירת LSASS DUMP עם כלים כמו procdump.exe, MINIDUMP ועוד..
-- ניתוח DUMP בכלי MIMIKATZ
-- שימוש בפרטים שנמצאו
+- Gaining control of a Windows computer in the network
+- Creating an LSASS DUMP with tools like procdump.exe, MINIDUMP and more..
+- Analyzing the DUMP with the MIMIKATZ tool
+- Using the details that were found
 
 LDAP:
 
-אחד מפתרונות התאמתות בדומיין הוא LDAP, אך הוא מותאם בעיקר ברכיבים\אפליקציות שלא שייכים למייקרוסופט. הפרוטוקול מאפשר גישה למידע מתוך ספריות, כמו AD. הוא מאפשר לא רק אימות, אלא גם אינטראקציה רגילה, כמו חיפושים וגישות למחשבים, קבוצות ומשתמשים.
+One of the authentication solutions in the domain is LDAP, but it's mainly adapted for components/applications that don't belong to Microsoft. The protocol allows access to information from directories, like the AD. It allows not only authentication, but also regular interaction, like searches and access to computers, groups and users.
 
 ![](../../assets/4a9aaedb484c.png)
 
-ישנם שני סוגי התחברויות ב-LDAP:
+There are two types of logins in LDAP:
 
-1 - התחברות פשוטה - המשתמש שולח לשרת LDAP בקשת התחברות עם השם משתמש שלו וסיסמה.
+1 - Simple login - the user sends the LDAP server a login request with their username and password.
 
-השרת משווה את הסיסמה ששלח המשתמש מול הסיסמה שרשומה אצלו, אם תואם - תקין.
+The server compares the password the user sent against the password registered with it, and if they match - fine.
 
-הבעיה היא ש-LDAP הוא לגמרי CLEARTEXT, לכן יש חשיבות רבה להצפנה כמו LDAPS.
+The problem is that LDAP is completely CLEARTEXT, so encryption like LDAPS is very important.
 
-2 - SASL BIND - התחברות מאומתת בשימוש בתהליכי אימות כגון NTLM או KERBEROS.
+2 - SASL BIND - an authenticated login using authentication processes such as NTLM or KERBEROS.
 
-משתמש שכבר מאומת בדומיין עם ה-TGT שלו ניגש לשירות שפועל באמצעות LDAP.
+A user who is already authenticated in the domain with their TGT goes to a service that operates using LDAP.
 
-השירות מבצע אימות SASL, פונה ל-DC ושולף TGS לשירות ה-LDAP.
+The service performs SASL authentication, turns to the DC and pulls a TGS for the LDAP service.
 
-בעיקרון, התהליך התאמתות BIND מתבצע כך שהיישום (כגון VPN\GITLAB…) עושה BIND עם שם משתמש וסיסמה ל-AD. זאת אומרת שלאותו היישום יש שם משתמש וסיסמה שמוגדרים לתהליך הזה מראש. מתוך ה-AD הוא מושך את המידע על המשתמש.
+Basically, the BIND authentication process works like this: the application (such as VPN / GITLAB...) does a BIND with a username and password to the AD. That means the application has a username and password defined for this process in advance. From the AD it pulls the information about the user.
 
-לדוגמא, משתמש שירות, כגון שירות GITLAB, מוגדר ל-AD עם פרטי משתמש ששמורים בקובץ [gitlab.rd](http://gitlab.rd)
+For example, a service user, like the GITLAB service, is defined to the AD with user details that are stored in the gitlab.rd file
 
-bind\_dn = CN=svcGitlab,OU=ServiceAccounts,DC=corp,DC=local
+`bind_dn = CN=svcGitlab,OU=ServiceAccounts,DC=corp,DC=local`
 
-bind\_pw = P@ssw0rd!
+`bind_pw = P@ssw0rd!`
 
-כך השירות עושה BIND אל ה-AD ושולח את השם משתמש וסיסמה שלו כדי להתאמת מול ה-LDAP.
+That's how the service does a BIND to the AD and sends its username and password in order to authenticate against the LDAP.
