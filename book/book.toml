@@ -8,3 +8,5 @@ src = "src"
 default-theme = "light"
 preferred-dark-theme = "light"
 additional-css = ["theme/girly.css"]
+site-url = "/cyber-notes-en/"
+git-repository-url = "https://github.com/ss0phxss/cyber-notes-en"
