@@ -48,5 +48,5 @@ The Word document turned out to be an earlier, longer copy of these notes: about
 
 Not added: the longer Active Directory certificate-services write-up (a safety check stopped translators on similar content, left for Sophia to add), personal reminders, bare video/room links, and the document's 134 images (none matches the book's images byte-for-byte; they may be re-saved copies of the same screenshots).
 
-## Added in Hebrew only
-- **Domain Exploitation, ESC15 (AD CS):** the document's extended section (five attack paths, impact, and how it is carried out) was copied unchanged into the **Hebrew** edition only, after the "CERTIFICATE ENROLLMENT" line. It is **not translated into English yet**; the English page still has only the shorter version. Search `knowledge/domain/domain-exploitation.md` in `book-he` to find it.
+## Domain Exploitation: ESC15 (AD CS) extended section
+The document's extended ESC15 section (five attack paths, impact, how it is carried out) is now in **both** editions: the Hebrew text unchanged in `book-he`, and an English translation in `book`, both placed after the "CERTIFICATE ENROLLMENT" line. Kept as in the source: the sentence that says taking over a CA is "almost impossible to detect", and the tool descriptions (Certify, Rubeus, Impacket), which are the author's wording.
