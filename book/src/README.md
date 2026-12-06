@@ -1,4 +1,6 @@
-# Hiiiii!!! 🐱
+# Hiiiii!!!
+
+<img class="hero-cat" src="assets/cat-hero.png" alt="A black cat with glowing eyes, the mascot of this book">
 
 Welcome! This is the English edition of my cyber security notes, translated from the original Hebrew GitBook.
 

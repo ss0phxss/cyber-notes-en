@@ -1,5 +1,7 @@
 # היי!!!
 
+<img class="hero-cat" src="assets/cat-hero.png" alt="A black cat with glowing eyes, the mascot of this book">
+
 ### Jump right in:
 
 **[My Writing](my-writings/digital-whisper/index.md)**
