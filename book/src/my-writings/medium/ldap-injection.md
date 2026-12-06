@@ -1,6 +1,6 @@
 # LDAP injection
 
-[![Logo](../../assets/7cfc948292fc.png)LDAP injectionMedium](https://medium.com/@shwajsophia/ldap-injection-5b4ab547846d)
+*Originally published on Medium: [LDAP injection](https://medium.com/@shwajsophia/ldap-injection-5b4ab547846d)*
 
 LDAP Injection is one of the less known, but crucial logic flaw attacks, its similar in principle to SQL Injection, but it is targeting LDAP services instead the DBs. We’re going now deeply into the topic to understand how it works, what it means and how to perform it, obviously for educational purposes only………………………….
 

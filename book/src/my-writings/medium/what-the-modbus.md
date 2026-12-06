@@ -1,6 +1,6 @@
 # what the MODBUS?!
 
-[![Logo](../../assets/7cfc948292fc.png)what the MODBUS; or — attacking SCADAMedium](https://medium.com/@shwajsophia/what-the-modbus-or-attacking-scada-535a7f74b16f)
+*Originally published on Medium: [what the MODBUS; or — attacking SCADA](https://medium.com/@shwajsophia/what-the-modbus-or-attacking-scada-535a7f74b16f)*
 
 What if i told you that you need to go through every single flower, to water it in the city? Or check the temperature of every centrifuge 👀 by yourself?
 

@@ -1,6 +1,6 @@
 # OAuth real quick
 
-[![Logo](../../assets/7cfc948292fc.png)OAuth real quickMedium](https://medium.com/@shwajsophia/oauth-3500d6dc6f2d)
+*Originally published on Medium: [OAuth real quick](https://medium.com/@shwajsophia/oauth-3500d6dc6f2d)*
 
 Whenever a user is signing into a new website, he’s providing information, creating a nickname and a password, but is it always the situation? Sometimes a user doesn’t want to go through all of these steps to enter a website, so he just chooses “continue with… Google/Facebook etc”.
 

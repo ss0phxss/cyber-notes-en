@@ -1,6 +1,6 @@
 # Weaponizing HTA
 
-[![Logo](../../assets/7cfc948292fc.png)Weaponizing HTAMedium](https://medium.com/@shwajsophia/weaponizing-hta-84f2d4420f79)
+*Originally published on Medium: [Weaponizing HTA](https://medium.com/@shwajsophia/weaponizing-hta-84f2d4420f79)*
 
 HTA or HTML application is a dynamic HTML , basically the same as a regular HTML page, except that it is run using mshta.exe and supports extra scripting languages like VBS, JScripts or even ActiveX. This type of file can provide full access to whoever uses it, because it runs in a full trust mode and allows different features. Mshta.exe is a software to execute the HTA files automatically, it’s default on internet explorer and windows, so the file can be executed by itself in this browser…
 

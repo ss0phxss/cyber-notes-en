@@ -1,6 +1,6 @@
 # SOCKS Proxy (SSH forwarding part 2)
 
-[![Logo](../../assets/7cfc948292fc.png)SOCKS Proxy (SSH forwarding part 2)Medium](https://medium.com/@shwajsophia/socks-proxy-ssh-forwarding-part-2-247b811e83ec)
+*Originally published on Medium: [SOCKS Proxy (SSH forwarding part 2)](https://medium.com/@shwajsophia/socks-proxy-ssh-forwarding-part-2-247b811e83ec)*
 
 Dynamic port forwarding is a powerful feature of SSH that allows you to create a SOCKS proxy on your machine.
 This proxy can be used to route traffic through the SSH server, enabling access to resources that may not be directly reachable from our machine.

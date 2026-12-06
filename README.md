@@ -1,4 +1,4 @@
-# Cyber Security Notes (English edition)
+# From 0 to 100 Labubu
 
 English translation of a Hebrew cyber security study book, built with [mdBook](https://rust-lang.github.io/mdBook/) and published with GitHub Pages.
 

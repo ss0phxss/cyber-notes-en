@@ -1,6 +1,6 @@
 # CTF 101 basic
 
-[![Logo](../../assets/7cfc948292fc.png)CTF 101 basicMedium](https://medium.com/@shwajsophia/ctf-101-basic-47c410902e5c)
+*Originally published on Medium: [CTF 101 basic](https://medium.com/@shwajsophia/ctf-101-basic-47c410902e5c)*
 
 Soooo here is a very basic 101 for CTFs:
 

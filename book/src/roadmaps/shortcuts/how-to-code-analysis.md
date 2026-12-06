@@ -1,6 +1,6 @@
 # How to: Code Analysis
 
-[![Logo](../../assets/7cfc948292fc.png)RoadMap: Source Code Analysis — White BoxMedium](https://medium.com/@shwajsophia/roadmap-source-code-analysis-white-box-6ed3a8dcbb3e)
+*Originally published on Medium: [RoadMap: Source Code Analysis — White Box](https://medium.com/@shwajsophia/roadmap-source-code-analysis-white-box-6ed3a8dcbb3e)*
 
 Soooooo — here is a secure code analysis roadmap, it could be short, but probably is going to be long, so sorry not sorry :)
 

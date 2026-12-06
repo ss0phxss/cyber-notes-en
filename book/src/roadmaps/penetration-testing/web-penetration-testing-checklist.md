@@ -1,516 +1,263 @@
-# WEB Penetration Testing Checklist
-
-Recon
-
-Things to check
-
-Links
-
-identify IP Addresses
-
-Nmap
-
-open ports,services running
-
-Subdomains
-
-are there any other subdomains used
-
-Identify Technologies
-
-iis,apache,wordpress,django,node,react, etc... use things like wappalyzer, and other methods.
-
-Exposed Information
-
-1) Google Dorking - are there any exposed documents, creds, admin panels, etc...
-2) Github, Pastebin - are there any exposed source code, use github search, gitsecrets...
-
-Directories and Files Enum
-
-using ffuf and burp crawler (dont forget extensions)
-
-URL Enum
-
-using gau,waybackurls,hakrawler
-
-Parameter Enum
-
-paramspider, arjun
-
-Finding Links in URL
-
-linkfinder (check for broken link hijacking)
-
-Client-Side JavaScript secrets
-
-are there any secrets as passwords,api keys,etc... xkeys is a tool for this
-
-Nuclei
-
-run all templates
-
-Exploiting
-
-Things to check
-
-Links
-
-Open Redirect
-
-Change arguments like url, redirect to another public address
-
-CSRF
-
-Check :
-1) if requests can be submitted without cookie
-2) what kind of cookie is present (JWT, MD5 etc)
-3) check for samesite other headers that denies CSRF
-4) token manipulation
-
-HTTP Injection
-
-Check if html objects can be injected to the front end of the side
-
-Request smuggling
-
-Check if we can submit two requests body in one POST request
-
-XSS
-
-Check for all XSS Kinds ( self, Reflected, Stored, DOM )
-
-Template injection (client and server)
-
-Check if server side is processing input without filtering - {{ 7\*7 }} for ex
-
-SQL injection
-
-1) Check for DB type submit payloads that matches DB type
-
-SSRF
-
-Check for arguments like url,
-
-Missing headers
-
-use nikto, look for commonly missed headers like anti-clickjacking,
-
-XXE
-
-Check for file upload and check if excel, word can be uploaded with malicious dtd/SYSTEM
-
-Subdomain Takeover
-
-Run nuclei with subdomain takeover templates
-
-Race Condition
-
-Submit two requests simultaneously and check for suspicious things
-
-IDOR/ BOLA
-
-Change arguments like Id, name, any related user and check if actions/ resources can be changed/ retrieved as another users.
-
-OAUTH
-
-Information disclosure
-
-Try sending arguments with null, empty to crush the web application and get sensitive information.
-All errors SHOULD return a generic error page to deflect attacks, any debugging information should not be returned, no status 500.
-
-RFI/LFI
-
-Search for arguments like file,path and do the classic ../../../ if Linux or ..\..\ if windows | for RFI just put remote computer hosting http server
-
-403 Bypass
-
-<https://github.com/lobuhi/byp4xx>
-
-File Uploading
-
-1) Check file extension validation (Important file extensions in git Tools/Wordlists/extensions.txt)
-2) Check file validation by MIME Type, if you change the MIME, does it assume the file really is of that type?
-3) Check for existence of file content validation mechanics on server-side such as Magic numbers, if there are none, look for ways to upload malicious files.
-4) If extension validation is present, try to bypass using different methods such as multiple extensions,etc.
-
-Rate Limit Bypass
-
-1) Check there really is Rate-limit, check requests that are sensitive like authentication, file upload, etc...
-2) Changing IP origin using headers (127.0.0.1)
-3) Changing user-agents, cookies, and IP address
-
-Directory traversal
-
-2FA/OTP Bypass
-
-Infrastructure
-
-Things to check
-
-Links
-
-Wxposed service search
-
-shodan, censys
-
-WAF Detect & Bypass
-
-Try using obfuscating tools like JJEncode and JSFuck on your payloads, on top of url encoding and etc.
-
-<https://github.com/PortSwigger/bypass-waf>
-
-Third Party Content
-
-websites, domains and techonology
-
-Backup & config leakage
-
-Wayback, gau, ffuf
-
-Testing
-
-Things to chheck
-
-Links
-
-Business logic abuse
-
-Find legitimate flows that can be abused (financial/workflow)
-
-Manual workflow mapping, Burp
-
-API auth & schema checks
-
-Validate auth per-endpoint, schema enforcement
-
-Postman, Burp, `jq`
-
-GraphQL specific
-
-Introspection, excessive depth, resolver auth
-
-`graphqlmap`, introspection queries
-
-OAuth / SAML checks
-
-Redirect URIs, token claims, SAML signature validation
-
-`jwt.io`, SAML debugging tools, Burp
-
-Client-side storage & CORS
-
-Check localStorage leaks, insecure CORS policies
-
-Browser devtools, Burp
-
-Automation / Snippets
-
-Things to chheck
-
-Links
-
-Low-noise nuclei scans
-
-Run info/severity-filtered template scans first
-
-`nuclei -l hosts.txt -tags info -o out`
-
-Directory fuzzing
-
-Fast discovery of common directories and extensions
-
-`ffuf -w wordlist -u https://target/FUZZ -e .php,.bak`
-
-Param aggregation
-
-Combine params from JS, wayback, swagger
-
-`paramspider -d target.com -o params.txt`
-
-Secret scanning
-
-Automated repo/CI secret detection
-
-`gitleaks detect -s . -r report.json`
-
-Safe automation rules
-
-Tag jobs by noise level and run passive→active→intrusive
-
-Use script comments and schedules in CI
-
-Cloud
-
-Cloud
-
-Cloud
-
-IMDS / metadata access
-
-Test for SSRF to instance metadata (IMDS)
-
-SSRF to `http://169.254.169.254`, Burp Collaborator
-
-Storage misconfigurations
-
-Check public S3/Blob/GCS buckets & permissions
-
-`s3recon`, `awscli`, `az storage`
-
-IAM & privilege checks
-
-Look for over-permissive roles, role chaining
-
-`PMapper`, `ScoutSuite`, IAM policy review
-
-Leaked cloud secrets
-
-Scan repos/artifacts for cloud keys
-
-`gitleaks`, `trufflehog`
-
-Container / K8s weaknesses
-
-Exposed Docker daemon, kubeconfigs, RBAC issues
-
-`kube-hunter`, `trivy`, search for `kubeconfig`
-
-More in-depth Check List
-
-Information Gathering
-
-Conduct Search Engine Discovery Reconnaissance for Information Leakage
-
-Fingerprint Web Server
-
-Review Webserver Metafiles for Information Leakage
-
-Enumerate Applications on Webserver
-
-Review Webpage Content for Information Leakage
-
-Identify Application Entry Points
-
-Map Execution Paths Through Application
-
-Fingerprint Web Application Framework
-
-Fingerprint Web Application
-
-Map Application Architecture
-
-Test Network Infrastructure Configuration
-
-Configuration and Deployment Management Testing
-
-Test Application Platform Configuration
-
-Test File Extensions Handling for Sensitive Information
-
-Review Old Backup and Unreferenced Files for Sensitive Information
-
-Enumerate Infrastructure and Application Admin Interfaces
-
-Test HTTP Methods
-
-Test HTTP Strict Transport Security
-
-Test RIA Cross Domain Policy
-
-Test File Permission
-
-Test for Subdomain Takeover
-
-Test Cloud Storage
-
-Identity Management Testing
-
-Test Role Definitions
-
-Test User Registration Process
-
-Test Account Provisioning Process
-
-Testing for Account Enumeration and Guessable User Account
-
-Testing for Weak or Unenforced Username Policy
-
-Authentication Testing
-
-Testing for Credentials Transported over an Encrypted Channel
-
-Testing for Default Credentials
-
-Testing for Weak Lock Out Mechanism
-
-Testing for Bypassing Authentication Schema
-
-Testing for Vulnerable Remember Password
-
-Testing for Browser Cache Weaknesses
-
-Testing for Weak Password Policy
-
-Testing for Weak Security Question Answer
-
-Testing for Weak Password Change or Reset Functionalities
-
-Testing for Weaker Authentication in Alternative Channel
-
-Authorization Testing
-
-Testing Directory Traversal File Include
-
-Testing for Bypassing Authorization Schema
-
-Testing for Privilege Escalation
-
-Testing for Insecure Direct Object References
-
-Session Management Testing
-
-Testing for Session Management Schema
-
-Testing for Cookies Attributes
-
-Testing for Session Fixation
-
-Testing for Exposed Session Variables
-
-Testing for Cross Site Request Forgery
-
-Testing for Logout Functionality
-
-Testing Session Timeout
-
-Testing for Session Puzzling
-
-Input Validation Testing
-
-Testing for Reflected Cross Site Scripting
-
-Testing for Stored Cross Site Scripting
-
-Testing for HTTP Verb Tampering
-
-Testing for HTTP Parameter Pollution
-
-Testing for SQL Injection
-
-Testing for Oracle
-
-Testing for MySQL
-
-Testing for SQL Server
-
-Testing PostgreSQL
-
-Testing for MS Access
-
-Testing for NoSQL Injection
-
-Testing for ORM Injection
-
-Testing for Client-side
-
-Testing for LDAP Injection
-
-Testing for XML Injection
-
-Testing for SSI Injection
-
-Testing for XPath Injection
-
-Testing for IMAP SMTP Injection
-
-Testing for Code Injection
-
-Testing for Local File Inclusion
-
-Testing for Remote File Inclusion
-
-Testing for Command Injection
-
-Testing for Buffer Overflow
-
-Testing for Heap Overflow
-
-Testing for Stack Overflow
-
-Testing for Format String
-
-Testing for Incubated Vulnerability
-
-Testing for HTTP Splitting Smuggling
-
-Testing for HTTP Incoming Requests
-
-Testing for Host Header Injection
-
-Testing for Server-side Template Injection
-
-Testing for Error Handling
-
-Testing for Error Code
-
-Testing for Stack Traces
-
-Testing for Weak Cryptography
-
-Testing for Weak SSL TLS Ciphers Insufficient Transport Layer Protection
-
-Testing for Padding Oracle
-
-Testing for Sensitive Information Sent via Unencrypted Channels
-
-Testing for Weak Encryption
-
-Business Logic Testing
-
-Introduction to Business Logic
-
-Test Business Logic Data Validation
-
-Test Ability to Forge Requests
-
-Test Integrity Checks
-
-Test for Process Timing
-
-Test Number of Times a Function Can Be Used Limits
-
-Testing for the Circumvention of Work Flows
-
-Test Defenses Against Application Misuse
-
-Test Upload of Unexpected File Types
-
-Test Upload of Malicious Files
-
-Client-side Testing
-
-Testing for DOM-Based Cross Site Scripting
-
-Testing for JavaScript Execution
-
-Testing for HTML Injection
-
-Testing for Client-side URL Redirect
-
-Testing for CSS Injection
-
-Testing for Client-side Resource Manipulation
-
-Testing Cross Origin Resource Sharing
-
-Testing for Cross Site Flashing
-
-Testing for Clickjacking
-
-Testing WebSockets
-
-Testing Web Messaging
-
-Testing Browser Storage
-
-Testing for Cross Site Script Inclusion
+# Web Penetration Testing Checklist
+
+A working checklist for testing a web application, from first recon to the cloud underneath it. Tick a box as you finish a check. Your ticks are saved in this browser, so you can come back to the same page tomorrow.
+
+**How the page is organized**
+
+| Part | What it is | Use it when |
+|---|---|---|
+| [1. Recon](#1-recon) | Map the target before touching anything | Day one |
+| [2. Exploiting](#2-exploiting) | Attack checks, one row per vulnerability class | Main testing |
+| [3. Infrastructure](#3-infrastructure) | Hosts, WAF, third parties, leaked backups | Alongside testing |
+| [4. Modern app testing](#4-modern-app-testing) | Business logic, APIs, GraphQL, OAuth/SAML, browser storage | Apps with an API or SSO |
+| [5. Automation snippets](#5-automation-snippets) | Copy-paste commands, ordered by noise | Scripting and CI |
+| [6. Cloud](#6-cloud) | Metadata, buckets, IAM, secrets, containers | Anything hosted in a cloud |
+| [7. Full checklist](#7-full-checklist-owasp-style) | The long, structured list, organized by area | Final coverage check |
+
+> **Noise order.** When you automate, go passive, then active, then intrusive. Start quiet.
+
+---
+
+## 1. Recon
+
+| Done | Check | What to do | Tools |
+|:---:|---|---|---|
+| <input type="checkbox"> | **IP addresses** | Identify the IP addresses involved | Nmap |
+| <input type="checkbox"> | **Open ports and services** | See what is open and what is running on it | Nmap |
+| <input type="checkbox"> | **Subdomains** | Are other subdomains in use? | |
+| <input type="checkbox"> | **Technologies** | IIS, Apache, WordPress, Django, Node, React, and so on | Wappalyzer, plus other methods |
+| <input type="checkbox"> | **Exposed information: search engines** | Google dorking: exposed documents, credentials, admin panels | Google dorks |
+| <input type="checkbox"> | **Exposed information: code hosts** | Exposed source code on GitHub or Pastebin | GitHub search, gitsecrets |
+| <input type="checkbox"> | **Directories and files** | Enumerate them, and do not forget file extensions | ffuf, Burp crawler |
+| <input type="checkbox"> | **URL enumeration** | Pull known URLs from archives and crawls | gau, waybackurls, hakrawler |
+| <input type="checkbox"> | **Parameter enumeration** | Find parameters the app accepts | paramspider, arjun |
+| <input type="checkbox"> | **Links inside URLs and pages** | Extract links, and check for broken link hijacking | linkfinder |
+| <input type="checkbox"> | **Client-side JavaScript secrets** | Passwords, API keys and the like inside JS files | xkeys |
+| <input type="checkbox"> | **Nuclei** | Run all templates | Nuclei |
+
+---
+
+## 2. Exploiting
+
+| Done | Check | What to do | Notes / links |
+|:---:|---|---|---|
+| <input type="checkbox"> | **Open redirect** | Change arguments like `url` and `redirect` to point at another public address | |
+| <input type="checkbox"> | **CSRF** | 1) Can requests be submitted without the cookie?<br>2) What kind of cookie is present (JWT, MD5, ...)?<br>3) Is there `SameSite` or another header that denies CSRF?<br>4) Try token manipulation | |
+| <input type="checkbox"> | **HTTP injection** | Check whether HTML objects can be injected into the front end of the site | |
+| <input type="checkbox"> | **Request smuggling** | Check whether you can submit two request bodies in one POST request | |
+| <input type="checkbox"> | **XSS** | Check all kinds: self, reflected, stored and DOM | |
+| <input type="checkbox"> | **Template injection (client and server)** | Check whether the server processes input without filtering, for example `{{ 7*7 }}` | |
+| <input type="checkbox"> | **SQL injection** | Identify the database type, then submit payloads that match it | |
+| <input type="checkbox"> | **SSRF** | Look for arguments like `url` | |
+| <input type="checkbox"> | **Missing headers** | Look for commonly missed headers, such as the anti-clickjacking one | nikto |
+| <input type="checkbox"> | **XXE** | Check file upload: can Excel or Word files be uploaded with a malicious DTD / `SYSTEM` entity? | |
+| <input type="checkbox"> | **Subdomain takeover** | Run Nuclei with the subdomain-takeover templates | Nuclei |
+| <input type="checkbox"> | **Race condition** | Submit two requests simultaneously and look for anything suspicious | |
+| <input type="checkbox"> | **IDOR / BOLA** | Change arguments like ID or name, or anything user-related, and check whether actions and resources can be changed or retrieved as another user | |
+| <input type="checkbox"> | **OAuth** | See [OAuth / SAML](#4-modern-app-testing) in part 4 | |
+| <input type="checkbox"> | **Information disclosure** | Send arguments with null or empty values to crash the application and expose sensitive information. Every error should return a generic error page, with no debugging information and no status 500. | |
+| <input type="checkbox"> | **RFI / LFI** | Look for arguments like `file` and `path`, then do the classic `../../../` on Linux or `..\..\` on Windows. For RFI, point it at a remote computer hosting an HTTP server. | |
+| <input type="checkbox"> | **Directory traversal** | Covered by the RFI / LFI row above | |
+| <input type="checkbox"> | **403 bypass** | | [byp4xx](https://github.com/lobuhi/byp4xx) |
+| <input type="checkbox"> | **File uploading** | 1) Check file extension validation (the important extensions are in `Tools/Wordlists/extensions.txt` in the git repo)<br>2) Check MIME-type validation: if you change the MIME type, does the app assume the file really is that type?<br>3) Check for server-side content validation such as magic numbers. If there is none, look for ways to upload malicious files.<br>4) If extension validation exists, try to bypass it, for example with multiple extensions | |
+| <input type="checkbox"> | **Rate-limit bypass** | 1) Check there really is a rate limit, on sensitive requests like authentication and file upload<br>2) Change the apparent IP origin using headers (`127.0.0.1`)<br>3) Change user agents, cookies and IP address | |
+| <input type="checkbox"> | **2FA / OTP bypass** | *(no notes yet in the original)* | |
+
+---
+
+## 3. Infrastructure
+
+| Done | Check | What to do | Tools / links |
+|:---:|---|---|---|
+| <input type="checkbox"> | **Exposed service search** | Look the target up on internet-wide scanners | Shodan, Censys |
+| <input type="checkbox"> | **WAF detect and bypass** | Try obfuscating your payloads with JJEncode or JSFuck, on top of URL encoding and so on | [PortSwigger/bypass-waf](https://github.com/PortSwigger/bypass-waf) |
+| <input type="checkbox"> | **Third-party content** | Note the websites, domains and technology the app pulls in | |
+| <input type="checkbox"> | **Backup and config leakage** | Look for leftover backups and config files | Wayback, gau, ffuf |
+
+---
+
+## 4. Modern app testing
+
+| Done | Check | What to do | Tools |
+|:---:|---|---|---|
+| <input type="checkbox"> | **Business logic abuse** | Find legitimate flows that can be abused (financial or workflow) | Manual workflow mapping, Burp |
+| <input type="checkbox"> | **API auth and schema** | Validate auth per endpoint, and check that the schema is enforced | Postman, Burp, `jq` |
+| <input type="checkbox"> | **GraphQL specifics** | Introspection, excessive query depth, resolver authorization | `graphqlmap`, introspection queries |
+| <input type="checkbox"> | **OAuth / SAML** | Redirect URIs, token claims, SAML signature validation | `jwt.io`, SAML debugging tools, Burp |
+| <input type="checkbox"> | **Client-side storage and CORS** | Check for `localStorage` leaks and insecure CORS policies | Browser devtools, Burp |
+
+---
+
+## 5. Automation snippets
+
+| Done | Snippet | Purpose | Command |
+|:---:|---|---|---|
+| <input type="checkbox"> | **Low-noise Nuclei scans** | Run info- and severity-filtered template scans first | `nuclei -l hosts.txt -tags info -o out` |
+| <input type="checkbox"> | **Directory fuzzing** | Fast discovery of common directories and extensions | `ffuf -w wordlist -u https://target/FUZZ -e .php,.bak` |
+| <input type="checkbox"> | **Parameter aggregation** | Combine parameters from JS, Wayback and Swagger | `paramspider -d target.com -o params.txt` |
+| <input type="checkbox"> | **Secret scanning** | Automated repo and CI secret detection | `gitleaks detect -s . -r report.json` |
+
+**Safe automation rules**
+
+- Tag jobs by noise level, and run them passive, then active, then intrusive.
+- Use script comments and schedules in CI.
+
+---
+
+## 6. Cloud
+
+| Done | Check | What to do | Tools |
+|:---:|---|---|---|
+| <input type="checkbox"> | **IMDS / metadata access** | Test for SSRF to the instance metadata service (IMDS) | SSRF to `http://169.254.169.254`, Burp Collaborator |
+| <input type="checkbox"> | **Storage misconfigurations** | Check public S3 / Blob / GCS buckets and their permissions | `s3recon`, `awscli`, `az storage` |
+| <input type="checkbox"> | **IAM and privilege checks** | Look for over-permissive roles and role chaining | `PMapper`, `ScoutSuite`, IAM policy review |
+| <input type="checkbox"> | **Leaked cloud secrets** | Scan repos and artifacts for cloud keys | `gitleaks`, `trufflehog` |
+| <input type="checkbox"> | **Container / Kubernetes weaknesses** | Exposed Docker daemon, kubeconfigs, RBAC issues | `kube-hunter`, `trivy`, search for `kubeconfig` |
+
+---
+
+## 7. Full checklist (OWASP style)
+
+The long version, grouped by area, for a final coverage check.
+
+### 7.1 Information gathering
+
+- [ ] Conduct search engine discovery reconnaissance for information leakage
+- [ ] Fingerprint the web server
+- [ ] Review web server metafiles for information leakage
+- [ ] Enumerate applications on the web server
+- [ ] Review webpage content for information leakage
+- [ ] Identify application entry points
+- [ ] Map execution paths through the application
+- [ ] Fingerprint the web application framework
+- [ ] Fingerprint the web application
+- [ ] Map the application architecture
+
+### 7.2 Configuration and deployment management
+
+- [ ] Test network infrastructure configuration
+- [ ] Test application platform configuration
+- [ ] Test file extension handling for sensitive information
+- [ ] Review old, backup and unreferenced files for sensitive information
+- [ ] Enumerate infrastructure and application admin interfaces
+- [ ] Test HTTP methods
+- [ ] Test HTTP Strict Transport Security
+- [ ] Test RIA cross-domain policy
+- [ ] Test file permissions
+- [ ] Test for subdomain takeover
+- [ ] Test cloud storage
+
+### 7.3 Identity management
+
+- [ ] Test role definitions
+- [ ] Test the user registration process
+- [ ] Test the account provisioning process
+- [ ] Test for account enumeration and guessable user accounts
+- [ ] Test for a weak or unenforced username policy
+
+### 7.4 Authentication
+
+- [ ] Credentials transported over an encrypted channel
+- [ ] Default credentials
+- [ ] Weak lockout mechanism
+- [ ] Bypassing the authentication schema
+- [ ] Vulnerable "remember password"
+- [ ] Browser cache weaknesses
+- [ ] Weak password policy
+- [ ] Weak security question answers
+- [ ] Weak password change or reset functionality
+- [ ] Weaker authentication in an alternative channel
+
+### 7.5 Authorization
+
+- [ ] Directory traversal / file include
+- [ ] Bypassing the authorization schema
+- [ ] Privilege escalation
+- [ ] Insecure direct object references
+
+### 7.6 Session management
+
+- [ ] Session management schema
+- [ ] Cookie attributes
+- [ ] Session fixation
+- [ ] Exposed session variables
+- [ ] Cross-site request forgery
+- [ ] Logout functionality
+- [ ] Session timeout
+- [ ] Session puzzling
+
+### 7.7 Input validation
+
+- [ ] Reflected cross-site scripting
+- [ ] Stored cross-site scripting
+- [ ] HTTP verb tampering
+- [ ] HTTP parameter pollution
+- [ ] SQL injection
+    - [ ] Oracle
+    - [ ] MySQL
+    - [ ] SQL Server
+    - [ ] PostgreSQL
+    - [ ] MS Access
+    - [ ] NoSQL injection
+    - [ ] ORM injection
+    - [ ] Client-side
+- [ ] LDAP injection
+- [ ] XML injection
+- [ ] SSI injection
+- [ ] XPath injection
+- [ ] IMAP / SMTP injection
+- [ ] Code injection
+    - [ ] Local file inclusion
+    - [ ] Remote file inclusion
+- [ ] Command injection
+- [ ] Buffer overflow
+    - [ ] Heap overflow
+    - [ ] Stack overflow
+    - [ ] Format string
+- [ ] Incubated vulnerability
+- [ ] HTTP splitting / smuggling
+- [ ] HTTP incoming requests
+- [ ] Host header injection
+- [ ] Server-side template injection
+
+### 7.8 Error handling
+
+- [ ] Error handling
+    - [ ] Error codes
+    - [ ] Stack traces
+
+### 7.9 Weak cryptography
+
+- [ ] Weak SSL/TLS ciphers and insufficient transport layer protection
+- [ ] Padding oracle
+- [ ] Sensitive information sent over unencrypted channels
+- [ ] Weak encryption
+
+### 7.10 Business logic
+
+- [ ] Introduction to business logic
+- [ ] Business logic data validation
+- [ ] Ability to forge requests
+- [ ] Integrity checks
+- [ ] Process timing
+- [ ] Limits on how many times a function can be used
+- [ ] Circumvention of workflows
+- [ ] Defenses against application misuse
+- [ ] Upload of unexpected file types
+- [ ] Upload of malicious files
+
+### 7.11 Client-side
+
+- [ ] DOM-based cross-site scripting
+- [ ] JavaScript execution
+- [ ] HTML injection
+- [ ] Client-side URL redirect
+- [ ] CSS injection
+- [ ] Client-side resource manipulation
+- [ ] Cross-origin resource sharing
+- [ ] Cross-site flashing
+- [ ] Clickjacking
+- [ ] WebSockets
+- [ ] Web messaging
+- [ ] Browser storage
+- [ ] Cross-site script inclusion

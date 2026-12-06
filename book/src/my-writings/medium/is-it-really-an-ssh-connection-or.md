@@ -1,6 +1,6 @@
 # Is it really an SSH connection or...???
 
-[![Logo](../../assets/7cfc948292fc.png)Is It Really an SSH connection, or…???Medium](https://medium.com/@shwajsophia/is-it-really-an-ssh-connection-or-a29abee240f3)
+*Originally published on Medium: [Is It Really an SSH connection, or…???](https://medium.com/@shwajsophia/is-it-really-an-ssh-connection-or-a29abee240f3)*
 
 “Well, the traffic seems legit, it’s just some ssh connections, whatever” — probably said somebody. But what if it’s not always so straightforward? Most of the time SSH connections are used for valid reasons, it’s known as a secure protocol that is not rare at all and we interact with it daily, but that’s not a reason to trust it blindly, because of SSH forwarding.
 

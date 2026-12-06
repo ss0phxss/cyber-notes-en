@@ -81,7 +81,7 @@ Different encodings (UTF-7, in the past) were also used to bypass escaped layers
 
 [![Logo](../../../assets/0b71074259b5.png)Html Escape/Unescape - W3cubToolstools.w3cub.com](https://tools.w3cub.com/html-escape-unescape)
 
-[![Logo](../../../assets/7cfc948292fc.png)Bypass XSS filter using HTML EscapeMedium](https://medium.com/@adonkidz7/bypass-xss-filter-using-html-escape-f2e06bebc8c3)
+*Originally published on Medium: [Bypass XSS filter using HTML Escape](https://medium.com/@adonkidz7/bypass-xss-filter-using-html-escape-f2e06bebc8c3)*
 
 ## Attribute escaping
 

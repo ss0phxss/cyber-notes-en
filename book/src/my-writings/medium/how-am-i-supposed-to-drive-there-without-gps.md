@@ -1,6 +1,6 @@
 # “How am I supposed to drive there without GPS??!”
 
-[![Logo](../../assets/7cfc948292fc.png)“How am I supposed to drive there without GPS??!”Medium](https://medium.com/@shwajsophia/how-am-i-supposed-to-drive-there-without-gps-c69dbb898d60)
+*Originally published on Medium: [“How am I supposed to drive there without GPS??!”](https://medium.com/@shwajsophia/how-am-i-supposed-to-drive-there-without-gps-c69dbb898d60)*
 
 As a fellow suffering citizen of north Israel (you will understand why in a minute), I feel like it’s my duty to deep into the problem that most of people like me are dealing with on a daily basis, which is NOT BEING ABLE TO USE GPS!!!!!!. In the current war in the Middle East, Israel is fighting against a lot of security challenges, one of them is happening mostly in cities of the north, for example Haifa… To mitigate the risk posed by guided rockets, such as the Shaheed rockets, from Iran/Lebanon, the Israeli government is taking steps to prevent these threats from targeting populated areas, by the disruption of navigation services. Sooo, many residents are experiencing difficulties using GPS-based services like Waze, Yango and Wolt, which is impacting (very very much) their daily lives…
 

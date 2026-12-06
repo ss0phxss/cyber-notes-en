@@ -32,7 +32,7 @@ Dynamic code analysis already looks more like a penetration test, where we try t
 
 The link to my roadmap:
 
-[![Logo](../../../assets/7cfc948292fc.png)RoadMap: Source Code Analysis — White BoxMedium](https://medium.com/@shwajsophia/roadmap-source-code-analysis-white-box-6ed3a8dcbb3e)
+*Originally published on Medium: [RoadMap: Source Code Analysis — White Box](https://medium.com/@shwajsophia/roadmap-source-code-analysis-white-box-6ed3a8dcbb3e)*
 
 Roadmaps
 

@@ -131,8 +131,9 @@ table { border-radius: 14px; overflow: hidden; }
 #searchbar { border-radius: 999px; padding: 6px 14px; }
 
 /* ---------- cats ---------- */
-/* paw-print bullets */
-.content ul > li::marker { content: "🐾  "; font-size: 0.9em; }
+/* soft pink bullets */
+.content ul > li::marker { color: var(--accent); }
+.content ol > li::marker { color: var(--accent); font-weight: 700; }
 
 /* cat ears on code blocks */
 pre { position: relative; margin-top: 28px; }
@@ -175,3 +176,12 @@ body::after {
   vertical-align: middle;
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 90'%3E%3Cpath d='M14 40 L18 6 L44 24 Z' fill='%23ffb3d6' stroke='%23d6247f' stroke-width='5' stroke-linejoin='round'/%3E%3Cpath d='M86 40 L82 6 L56 24 Z' fill='%23ffb3d6' stroke='%23d6247f' stroke-width='5' stroke-linejoin='round'/%3E%3Cellipse cx='50' cy='54' rx='38' ry='32' fill='%23fff0f7' stroke='%23d6247f' stroke-width='5'/%3E%3Cellipse cx='36' cy='50' rx='5' ry='7' fill='%233d2147'/%3E%3Cellipse cx='64' cy='50' rx='5' ry='7' fill='%233d2147'/%3E%3Ccircle cx='38' cy='48' r='1.8' fill='white'/%3E%3Ccircle cx='66' cy='48' r='1.8' fill='white'/%3E%3Ccircle cx='25' cy='62' r='6' fill='%23ffb3d6' opacity='.6'/%3E%3Ccircle cx='75' cy='62' r='6' fill='%23ffb3d6' opacity='.6'/%3E%3Cpath d='M45 60 L55 60 L50 66 Z' fill='%23ff4fa0'/%3E%3Cpath d='M50 66 Q44 74 38 68 M50 66 Q56 74 62 68' fill='none' stroke='%233d2147' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M8 56 L24 58 M8 66 L24 64 M92 56 L76 58 M92 66 L76 64' stroke='%233d2147' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center / contain;
 }
+
+/* checklist tables and tick boxes */
+input[type="checkbox"] { accent-color: var(--accent); width: 1.15em; height: 1.15em; cursor: pointer; vertical-align: middle; }
+.content table { width: 100%; font-size: 0.93em; }
+.content table td:first-child, .content table th:first-child { text-align: center; }
+.content table td { vertical-align: top; }
+.content table td:nth-child(2) { white-space: nowrap; }
+.content li:has(> input[type="checkbox"]) { list-style: none; margin-left: -1.2em; }
+.content li:has(> input[type="checkbox"])::marker { content: ""; }

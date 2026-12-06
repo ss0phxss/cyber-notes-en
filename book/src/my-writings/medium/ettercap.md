@@ -1,6 +1,6 @@
 # EtterCap
 
-[![Logo](../../assets/7cfc948292fc.png)EtterFILTER & EtterCapMedium](https://medium.com/@shwajsophia/etterfilter-ettercap-162591fb091d)
+*Originally published on Medium: [EtterFILTER & EtterCap](https://medium.com/@shwajsophia/etterfilter-ettercap-162591fb091d)*
 
 In the world of github and google there is a plenty of different tools that can help you perform MITM attack or intercept network traffic. In this “article” (too hard to call it so) I will try and explain the EtterCap and it’s abilities.
 

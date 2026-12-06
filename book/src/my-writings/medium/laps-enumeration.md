@@ -1,6 +1,6 @@
 # LAPS enumeration
 
-[![Logo](../../assets/7cfc948292fc.png)LAPS enumerationMedium](https://medium.com/@shwajsophia/laps-enumeration-c658a6ad6449)
+*Originally published on Medium: [LAPS enumeration](https://medium.com/@shwajsophia/laps-enumeration-c658a6ad6449)*
 
 LAPS protocol is a Microsoft security feature designed to manage and secure local administrator passwords across Windows systems. It ensures that each computer on a network has it’s own unique, unreversible password. These passwords are automatically updated and stored in Active Directory, they’re protected by ACLs so only specific users can access them. Seems very secure, doesn’t it?
 
