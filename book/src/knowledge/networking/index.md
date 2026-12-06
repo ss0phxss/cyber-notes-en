@@ -90,6 +90,8 @@ Virtual network, VLAN:
 
 A logical split of one physical switch into several isolated networks at layer 2. A VLAN Tag is added to the packets involved (the 802.1Q protocol). A port that connects between switches and carries several VLANs in parallel is called a Trunk.
 
+A VLAN lets you separate departments in the network, and so makes managing it more efficient. The switch adds a VLAN ID tag (an identifying number for the VLAN) to every packet sent in the network, so it knows which logical network the packet belongs to, even when it arrives over the same physical cable.
+
 Virtual routing, VRF:
 
 The "big brother" of the VLAN, but at layer 3. It lets one physical router hold several separate routing tables in parallel. This allows complete separation of traffic, so two different departments can use the same internal IP addresses on the same router without any collision.

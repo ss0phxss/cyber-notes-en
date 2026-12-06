@@ -46,6 +46,8 @@ Media: RS‑232, RS‑485, ProfiNet, EtherNet/IP, Fiber, Cellular (3G/4G), Micro
 
 A very simple protocol. It works with "operation codes" (Function Codes) such as reading states (Read Coils), reading registers (Read Holding Registers), or writing to a single register (Write Single Register). Every device has its own address (a slave address in RTU, or a TCP address with a Unit Identifier). The data is divided into different types: coils (bits), discrete inputs, input registers (read only), and holding registers (read/write, 16 bit). In the older versions there is no authentication or encryption, and if a fault occurs the device returns an exception code.
 
+Modbus is the most common protocol in SCADA. It works in a MASTER-SLAVE configuration, on port 502. It has no authentication, no encryption and no session management, which means the protocol can be exploited with a simple MITM. In addition, the protocol is exposed to BUFFER OVERFLOW, <!-- The source sentence is cut off here. -->
+
 **DNP3 (Distributed Network Protocol 3)**
 
 A more advanced protocol. It supports binary and analog events, timestamps, and a sequence of events (Sequence of Events). It is also possible to add authentication to the secure versions, and it fits an event-driven environment better.

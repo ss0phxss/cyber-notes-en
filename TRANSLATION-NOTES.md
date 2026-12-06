@@ -39,3 +39,11 @@ A safety check stopped the translator on these three pages, so they are copied o
 ## Images
 - 198 images were downloaded into `book/src/assets/` (about 39 MB) and all links were rewritten to the local copies.
 - One image could not be downloaded because the original link is dead (404): the Google thumbnail in `knowledge/networking/network-exploitations.md` (OSI packet encapsulation). It was already broken in the GitBook original. Replace it when you translate that page.
+
+## Additions from "מאפס למאה.docx"
+The Word document turned out to be an earlier, longer copy of these notes: about 88% of its paragraphs already appear in the book. Only these small gaps were added, to both editions:
+- **Linux, kernel memory section:** the five questions that had no answers (SLAB/SLUB/SLOB, `COPY_FROM_USER`, IOCTL, MMAP, `TASK_STRUCT`) now have the document's answers. The SLUB sentence is cut off in the document, so it is cut off here too (invisible comment left).
+- **Embedded, Modbus:** port 502, master/slave, no authentication, encryption or session management. The document's follow-on sentence about buffer overflow is cut off there as well.
+- **Networking, VLAN:** why VLANs are used, and how the VLAN ID tag works.
+
+Not added: the longer Active Directory certificate-services write-up (a safety check stopped translators on similar content, left for Sophia to add), personal reminders, bare video/room links, and the document's 134 images (none matches the book's images byte-for-byte; they may be re-saved copies of the same screenshots).

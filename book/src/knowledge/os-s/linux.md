@@ -252,15 +252,33 @@ The VMALLOC function - an allocation of contiguous virtual memory from inside th
 
 ---
 
-What are SLAB and SLOB allocations and what is their purpose?
+**What are SLAB and SLOB allocations and what is their purpose?**
 
-How do you access USER SPACE memory from inside a kernel?
+Smart mechanisms inside the Linux kernel that manage memory allocation so that it happens quickly. Among them:
 
-What is IOCTL and when do you use it?
+- **SLAB allocations** - allocations for the kernel that manage a CACHE of objects that are ready to use.
+- **SLUB allocation** - an upgrade of SLAB that allows the recipient to... <!-- The source sentence is cut off here. -->
+- **SLOB allocation** - a relatively simple allocation, useful for small systems.
 
-How do you map memory (MEMORY MAPPING)?
+**How do you access USER SPACE memory from inside a kernel?**
 
-What is TASK\_STRUCT and how does a kernel manage processes and threads?
+To access memory that was allocated for a user, from inside the kernel, there are special functions, such as `COPY_FROM_USER()`.
+
+The purpose of these functions is to stop the kernel from accessing virtual memory in an unsafe way. Virtual memory is the type of memory the user has access to.
+
+If a user sends the kernel an address that doesn't exist for them, the kernel will try to access it, and because the kernel can't handle such problems *by itself*, it goes into a system crash: KERNEL PANIC. Legitimate functions like `COPY_FROM_USER` verify that you are really accessing an existing, valid address.
+
+**What is IOCTL and when do you use it?**
+
+An IOCTL call is a special SYSCALL that lets a user process send custom commands and parameters to drivers. It's used when you need to set or fetch information that can't be done with READ/WRITE, mainly hardware changes or specific commands.
+
+**How do you map memory (MEMORY MAPPING)?**
+
+Memory mapping is done with MMAP: the user points to a virtual address in USER SPACE that is linked to a physical address, and the kernel handles the link through the MMU.
+
+**What is TASK\_STRUCT and how does a kernel manage processes and threads?**
+
+The TASK\_STRUCT is the structure that represents a process or a THREAD in Linux. The kernel keeps a list of STRUCTS, one for every process, and uses them to manage CPU scheduling, synchronization, state and more...
 
 ---
 
