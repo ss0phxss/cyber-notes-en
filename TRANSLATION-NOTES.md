@@ -47,3 +47,6 @@ The Word document turned out to be an earlier, longer copy of these notes: about
 - **Networking, VLAN:** why VLANs are used, and how the VLAN ID tag works.
 
 Not added: the longer Active Directory certificate-services write-up (a safety check stopped translators on similar content, left for Sophia to add), personal reminders, bare video/room links, and the document's 134 images (none matches the book's images byte-for-byte; they may be re-saved copies of the same screenshots).
+
+## Added in Hebrew only
+- **Domain Exploitation, ESC15 (AD CS):** the document's extended section (five attack paths, impact, and how it is carried out) was copied unchanged into the **Hebrew** edition only, after the "CERTIFICATE ENROLLMENT" line. It is **not translated into English yet**; the English page still has only the shorter version. Search `knowledge/domain/domain-exploitation.md` in `book-he` to find it.
