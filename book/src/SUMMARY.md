@@ -126,3 +126,20 @@
 - [Penetration Testing](roadmaps/penetration-testing/index.md)
   - [Testing Approaches](roadmaps/penetration-testing/testing-approaches.md)
   - [WEB Penetration Testing Checklist](roadmaps/penetration-testing/web-penetration-testing-checklist.md)
+
+# Interview Prep
+
+- [Interview Prep](interview-prep/index.md)
+  - [Your Story in 60 Seconds](interview-prep/your-story.md)
+  - [Web and API Penetration Testing](interview-prep/web-api-pentesting.md)
+  - [Vulnerability Research and Reproduction](interview-prep/vulnerability-research.md)
+  - [Client-Facing Penetration Tests](interview-prep/client-pentests.md)
+  - [DAST and Agentic Penetration Testing](interview-prep/dast-and-agentic.md)
+  - [Source Code Analysis](interview-prep/source-code-analysis.md)
+  - [Active Directory, Kerberos, DNS and SMB](interview-prep/ad-kerberos-network.md)
+  - [Reverse Engineering and Memory Corruption](interview-prep/reverse-engineering-memory.md)
+  - [Windows, Linux, Embedded and Protocols](interview-prep/os-embedded-protocols.md)
+  - [Defense Evasion: What to Say](interview-prep/defense-evasion.md)
+  - [Tools, Python and AI](interview-prep/tools-python-ai.md)
+  - [Teaching and Your Publications](interview-prep/teaching-and-writing.md)
+  - [Mock Interview: Rapid-Fire Questions](interview-prep/mock-interview.md)
