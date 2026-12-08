@@ -1,9 +1,5 @@
 # Reverse Engineering and Memory Corruption
 
-> **On your resume:** "Reverse Engineering: Memory Corruptions, Injection Vulnerabilities, GDB, Ghidra, Binary Analysis, Vulnerability Analysis" and your Digital Whisper article on stack canaries
->
-> **Why it matters in interviews:** this is a skill that's easy to claim and hard to fake, so interviewers verify it by asking you to explain concepts and workflows in detail. **How often it comes up: high.**
-
 ## What the interviewer is really testing
 
 Whether you understand **what happens in memory and on the CPU**, not only the vocabulary. Interviewers love asking "why does this protection exist, and what does it *not* stop?"

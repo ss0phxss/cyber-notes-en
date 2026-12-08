@@ -1,9 +1,5 @@
 # Teaching and Your Publications
 
-> **On your resume:** "Instructor-Volunteer: mentored high-school students in cybersecurity and computer science, including training sessions and hackathons", "Teaching Assistant: assisted students in Computer Science, Mathematics, and Medicine Studies", and "Publications & Technical Writing: Digital Whisper (issues 171, 174), Global Security (March 2025, p. 68), Medium"
->
-> **Why it matters in interviews:** anything you wrote is fair game for deep questions, and teaching shows communication skill. Interviewers treat both as evidence of real understanding. **How often it comes up: high.**
-
 ## What the interviewer is really testing
 
 Mentoring and publishing are **evidence** that you understand things well enough to explain them, and that you take initiative outside your job. Interviewers use them to test **depth**: if you wrote about it, expect a hard follow-up.

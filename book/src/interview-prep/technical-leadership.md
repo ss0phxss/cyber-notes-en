@@ -1,9 +1,5 @@
 # Technical Leadership
 
-> **On your resume:** "Led technical research within a cybersecurity team, conducting offensive security research and penetration testing." You also supported a team's research direction and mentored students.
->
-> **Why it matters in interviews:** a leadership line makes the interviewer test you on **judgment, prioritization and people skills**, not only on technique. Expect it in almost every interview for a researcher with team experience. **How often it comes up: high.**
-
 ## What the interviewer is really testing
 
 Whether "tech lead" means you **made the team better and delivered**, or just held a title. They look for how you set direction, make decisions under uncertainty, raise other people's work, and handle disagreement.

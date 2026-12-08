@@ -1,9 +1,5 @@
 # DAST and Agentic Penetration Testing
 
-> **On your resume:** "Contribute vulnerability research to an agentic penetration-testing product..." and "Support DAST product improvements through vulnerability research, reproduction, and evaluation of detection capabilities." and, under Agentic Security: "Agentic Penetration-Testing Research, Vulnerability Reproduction, Automated Security Testing"
->
-> **Why it matters in interviews:** this is what makes your profile stand out. Agentic and AI-driven security is new, so interviewers are curious and will push on whether you understand both the promise and the limits. **How often it comes up: high.**
-
 ## What the interviewer is really testing
 
 Two things: whether you understand **where automated testing helps and where it fails**, and whether you can think critically about **AI-driven security tools** without either hyping or dismissing them. This is the area where a researcher who also builds and evaluates tools stands out.

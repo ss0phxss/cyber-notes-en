@@ -1,9 +1,5 @@
 # Mock Interview: Rapid-Fire Questions
 
-> **On your resume:** everything above, in one place
->
-> **Why it matters in interviews:** interviews move quickly between topics, so you need short, confident answers across your whole resume. **How often it comes up: very high.**
-
 How to use this page: have someone read each question, or cover the answer and say yours out loud **in under 30 seconds**. Then compare. The answers here are short on purpose. Add your own example from your experience to make them yours.
 
 ## Fundamentals

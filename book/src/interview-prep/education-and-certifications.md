@@ -1,9 +1,5 @@
 # Education and Certifications
 
-> **On your resume:** a B.A. in Communication (in progress), a Cyber Security Practitioner course from the military's training school (2023), a Cisco Ethical Hacking course (2024), TryHackMe paths in Offensive Pentesting and Web Penetration Testing (2024), high school graduation with honors (2022), and a teaching-assistant role in Computer Science, Mathematics and Medicine Studies (2022).
->
-> **Why it matters in interviews:** interviewers use education and certificates to ask **"what do you actually know from this, and how do you keep learning?"** A certificate is never the answer. What you can *explain and demonstrate* from it is. **How often it comes up: medium, but it often opens a deeper technical question.**
-
 ## What the interviewer is really testing
 
 - Do you have **structured foundations**, and can you describe them in your own words?

@@ -1,9 +1,5 @@
 # MITRE ATT&CK and OWASP in Practice
 
-> **On your resume:** "Application Security: Web/API Penetration Testing, Vulnerability Research, Source Code Analysis, MITRE, OWASP top ten".
->
-> **Why it matters in interviews:** these are the **shared vocabulary** of the profession. Interviewers use them to check that you can speak the same language as a security team and map your work to recognized standards. Listing "MITRE" and "OWASP" on a resume guarantees at least one question on each. **How often it comes up: very high.**
-
 ## What the interviewer is really testing
 
 Not whether you can recite the lists, but whether you **use** them: to plan a test, to describe a finding, to explain coverage to a client, and to improve detection.

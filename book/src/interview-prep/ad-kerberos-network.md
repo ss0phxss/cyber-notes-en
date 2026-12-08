@@ -1,9 +1,5 @@
 # Active Directory, Kerberos, DNS and SMB
 
-> **On your resume:** "Network & Domain Security: Active Directory, Kerberos, DNS, SMB, ..." and "Performed network and domain security assessments, analyzing authentication mechanisms, communication protocols, and system architectures."
->
-> **Why it matters in interviews:** Active Directory and Kerberos are classic deep-dive topics. If they appear on your resume, expect to be asked to explain how Kerberos works and one attack with its fix. **How often it comes up: high.**
-
 ## What the interviewer is really testing
 
 Whether you understand **how enterprise authentication actually works**, so that you can explain *why* an attack works, not just name it. For each attack class they also want to hear the **detection and the fix**.

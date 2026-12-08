@@ -1,9 +1,5 @@
 # Network Reconnaissance and Protocol Research
 
-> **On your resume:** "Network & Domain Security: ... Network Reconnaissance, ... Protocol Research", and "Researched vulnerabilities and attack vectors across Windows, Linux, embedded systems, and network protocols."
->
-> **Why it matters in interviews:** reconnaissance shows **discipline** (you map before you attack), and protocol research shows **depth** (you go below the tool and read how things really work). Protocol research is rare on resumes, so it's something interviewers will want to explore. **How often it comes up: high.**
-
 ## What the interviewer is really testing
 
 For recon: do you **stay in scope, move from passive to active, and read results correctly**? For protocol research: can you describe a **repeatable method** for understanding an unfamiliar protocol and finding where it breaks?

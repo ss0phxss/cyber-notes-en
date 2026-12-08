@@ -1,9 +1,5 @@
 # Injection Vulnerabilities
 
-> **On your resume:** "Reverse Engineering: Memory Corruptions, Injection Vulnerabilities, GDB, Ghidra, Binary Analysis, Vulnerability Analysis".
->
-> **Why it matters in interviews:** injection is the **classic vulnerability family**. It's the easiest area for an interviewer to probe deeply, because every variant has the same root cause, and good candidates can explain it in one sentence and then apply it to anything. **How often it comes up: very high.**
-
 ## What the interviewer is really testing
 
 Whether you understand the **root cause**, not just the payloads. "What's the common thread between SQL injection, command injection and XSS?" is a favorite question.

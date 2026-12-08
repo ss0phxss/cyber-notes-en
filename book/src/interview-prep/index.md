@@ -17,7 +17,7 @@ Lessons built from the skills and experience on your resume. Each one has the sa
 
 ## Your resume, mapped to lessons
 
-Every item on your resume has a lesson, and every lesson opens with a box that quotes the resume line it covers and says **why it matters in interviews** and **how often it comes up**.
+Every item on your resume has a lesson.
 
 | What's on your resume | Lesson |
 |---|---|

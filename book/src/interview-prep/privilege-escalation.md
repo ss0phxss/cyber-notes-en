@@ -1,9 +1,5 @@
 # Privilege Escalation
 
-> **On your resume:** "Network & Domain Security: Active Directory, Kerberos, DNS, SMB, Network Reconnaissance, Privilege Escalation, Defense Evasion, Protocol Research".
->
-> **Why it matters in interviews:** privilege escalation is how an initial foothold becomes real impact, so it's a **standard question** for any offensive role. Interviewers like it because the answer reveals whether you work from a **method** (enumerate, then decide) or from a pile of tricks. **How often it comes up: high.**
-
 ## What the interviewer is really testing
 
 Whether you can describe an **enumeration-driven approach**, name the main categories on both Windows and Linux, and always connect each to its **fix and detection**.

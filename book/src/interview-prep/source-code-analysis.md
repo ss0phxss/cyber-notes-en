@@ -1,9 +1,5 @@
 # Source Code Analysis
 
-> **On your resume:** "Application Security: ... Source Code Analysis"
->
-> **Why it matters in interviews:** code review questions test how you think, because there's no tool to hide behind. Interviewers often hand you a short snippet and ask what's wrong. **How often it comes up: medium to high.**
-
 ## What the interviewer is really testing
 
 Whether you can read unfamiliar code and **find security-relevant behavior quickly**, and whether you understand what static tools can and can't tell you.
