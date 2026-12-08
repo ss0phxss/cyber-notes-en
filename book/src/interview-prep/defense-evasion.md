@@ -1,9 +1,5 @@
 # Defense Evasion: What to Say
 
-## What the interviewer is really testing
-
-"Defense evasion" on a resume can mean very different things. The interviewer wants to find out three things: **do you understand how detection works**, **do you work ethically and inside authorization**, and **can you turn the knowledge into better defenses**. Technique trivia matters much less than all three.
-
 ## The knowledge you need
 
 ### What it is

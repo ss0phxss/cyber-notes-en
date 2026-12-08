@@ -1,11 +1,5 @@
 # Education and Certifications
 
-## What the interviewer is really testing
-
-- Do you have **structured foundations**, and can you describe them in your own words?
-- Do you **keep learning** on your own?
-- How does your **non-CS degree** shape your strengths? (This one is an opportunity.)
-
 ## The knowledge you need
 
 ### Each item on your resume, and how to talk about it
@@ -38,7 +32,7 @@ Many security failures are **communication failures**: a finding nobody understo
 - Writing that's **clear and short**. Your publications are the proof.
 - **Listening** to a client's real concern before presenting results.
 
-### Continuous learning: what interviewers want to hear
+### Continuous learning
 
 A habit, not a list: labs, CTFs, reading advisories and papers, reproducing a new CVE, and writing about what you learn. Mention what you're learning *right now*.
 

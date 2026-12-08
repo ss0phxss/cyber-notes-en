@@ -1,9 +1,5 @@
 # Active Directory, Kerberos, DNS and SMB
 
-## What the interviewer is really testing
-
-Whether you understand **how enterprise authentication actually works**, so that you can explain *why* an attack works, not just name it. For each attack class they also want to hear the **detection and the fix**.
-
 ## The knowledge you need
 
 ### Active Directory in one picture

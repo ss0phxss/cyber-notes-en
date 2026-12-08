@@ -1,9 +1,5 @@
 # DAST and Agentic Penetration Testing
 
-## What the interviewer is really testing
-
-Two things: whether you understand **where automated testing helps and where it fails**, and whether you can think critically about **AI-driven security tools** without either hyping or dismissing them. This is the area where a researcher who also builds and evaluates tools stands out.
-
 ## The knowledge you need
 
 ### The testing family

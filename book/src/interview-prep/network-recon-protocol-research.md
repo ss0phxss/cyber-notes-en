@@ -1,9 +1,5 @@
 # Network Reconnaissance and Protocol Research
 
-## What the interviewer is really testing
-
-For recon: do you **stay in scope, move from passive to active, and read results correctly**? For protocol research: can you describe a **repeatable method** for understanding an unfamiliar protocol and finding where it breaks?
-
 ## The knowledge you need
 
 ### Network reconnaissance, step by step

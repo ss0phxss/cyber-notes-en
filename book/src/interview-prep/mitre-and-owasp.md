@@ -1,9 +1,5 @@
 # MITRE ATT&CK and OWASP in Practice
 
-## What the interviewer is really testing
-
-Not whether you can recite the lists, but whether you **use** them: to plan a test, to describe a finding, to explain coverage to a client, and to improve detection.
-
 ## The knowledge you need
 
 ### OWASP: a family, not one list

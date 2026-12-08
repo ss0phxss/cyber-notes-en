@@ -1,9 +1,5 @@
 # Windows, Linux, Embedded and Protocols
 
-## What the interviewer is really testing
-
-Breadth with substance: can you explain the **fundamentals of operating systems and protocols** well enough to reason about security across very different environments? Embedded and industrial systems stand out on a resume, because few candidates know them.
-
 ## The knowledge you need
 
 ### Operating system fundamentals (true on every OS)

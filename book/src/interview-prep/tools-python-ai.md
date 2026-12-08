@@ -1,9 +1,5 @@
 # Tools, Python and AI
 
-## What the interviewer is really testing
-
-Whether the tools are **extensions of your thinking** or a crutch. A strong answer explains *what the tool does under the hood* and *when you'd choose something else*. For Python and AI, they test whether you can build small, useful things and reason about their risks.
-
 ## The knowledge you need
 
 ### Burp Suite
@@ -39,7 +35,7 @@ Template-based scanner. Covered in [DAST and Agentic Penetration Testing](dast-a
 
 ### Python for security (be ready to code a little)
 
-Typical interview tasks are small and practical. Know `requests`, `socket`, `argparse`, `re`, `json`, `concurrent.futures` and how to read and write files.
+Typical practical tasks are small. Know `requests`, `socket`, `argparse`, `re`, `json`, `concurrent.futures` and how to read and write files.
 
 A security-header checker, short enough to write on a whiteboard:
 

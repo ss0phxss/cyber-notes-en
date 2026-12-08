@@ -1,9 +1,5 @@
 # Source Code Analysis
 
-## What the interviewer is really testing
-
-Whether you can read unfamiliar code and **find security-relevant behavior quickly**, and whether you understand what static tools can and can't tell you.
-
 ## The knowledge you need
 
 ### A method for reviewing code you've never seen

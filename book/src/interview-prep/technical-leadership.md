@@ -1,9 +1,5 @@
 # Technical Leadership
 
-## What the interviewer is really testing
-
-Whether "tech lead" means you **made the team better and delivered**, or just held a title. They look for how you set direction, make decisions under uncertainty, raise other people's work, and handle disagreement.
-
 ## The knowledge you need
 
 ### What a technical lead on a research team actually does

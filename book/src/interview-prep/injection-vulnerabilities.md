@@ -1,9 +1,5 @@
 # Injection Vulnerabilities
 
-## What the interviewer is really testing
-
-Whether you understand the **root cause**, not just the payloads. "What's the common thread between SQL injection, command injection and XSS?" is a favorite question.
-
 ## The knowledge you need
 
 ### The one idea
@@ -63,7 +59,7 @@ Both are "data crossing a boundary and being treated as something else." In memo
 
 ## Traps to avoid
 
-- **Listing payloads.** Interviewers want the *mechanism*.
+- **Listing payloads.** The *mechanism* matters more than any payload.
 - **"Just sanitize input."** Say parameterization and context-specific encoding.
 - **Forgetting out-of-band and blind cases** when a question says "the page shows nothing."
 

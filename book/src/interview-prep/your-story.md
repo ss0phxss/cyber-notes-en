@@ -1,9 +1,5 @@
 # Your Story in 60 Seconds
 
-## What the interviewer is really testing
-
-"Tell me about yourself" is not small talk. They want to know, in one minute: **what you do, how deep you go, and whether you can communicate**. In a security role, communication is half the job, because every finding ends up in front of a developer, a manager or a client.
-
 ## The knowledge you need
 
 Your resume has a clear arc. Say it in this order:

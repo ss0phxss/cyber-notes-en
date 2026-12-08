@@ -1,9 +1,5 @@
 # Reverse Engineering and Memory Corruption
 
-## What the interviewer is really testing
-
-Whether you understand **what happens in memory and on the CPU**, not only the vocabulary. Interviewers love asking "why does this protection exist, and what does it *not* stop?"
-
 ## The knowledge you need
 
 ### How a program lives in memory
@@ -41,7 +37,7 @@ Whether you understand **what happens in memory and on the CPU**, not only the v
 
 A **canary** is a value placed on the stack between local variables and the saved return address. A function checks it before returning. If a buffer overflow overwrote the return address, it almost certainly also overwrote the canary, so the check fails and the program aborts.
 
-Why this matters in an interview: you can explain **how** it works, **what it costs** (a little performance), and **what it doesn't cover**. Typical weak points, at the level interviewers expect: an **information leak** that reveals the canary, **forking servers** whose canary stays the same across child processes, and bugs that overwrite **other targets** (such as function pointers) without touching the canary. The robust answer is **defense in depth**: canaries plus ASLR plus NX plus fixing the bug.
+What to be able to explain: **how** it works, **what it costs** (a little performance), and **what it doesn't cover**. Typical weak points, at a conceptual level: an **information leak** that reveals the canary, **forking servers** whose canary stays the same across child processes, and bugs that overwrite **other targets** (such as function pointers) without touching the canary. The robust answer is **defense in depth**: canaries plus ASLR plus NX plus fixing the bug.
 
 ### Static vs dynamic analysis
 

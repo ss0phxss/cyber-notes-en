@@ -1,9 +1,5 @@
 # Privilege Escalation
 
-## What the interviewer is really testing
-
-Whether you can describe an **enumeration-driven approach**, name the main categories on both Windows and Linux, and always connect each to its **fix and detection**.
-
 ## The knowledge you need
 
 ### Two kinds of escalation
@@ -43,7 +39,7 @@ Whether you can describe an **enumeration-driven approach**, name the main categ
 | **Kernel vulnerabilities** | An unpatched kernel flaw | Patch, and reduce attack surface |
 | **Credentials in files and history** | Keys, passwords and tokens left in readable places | Secrets management, permissions |
 
-Your own pages cover this: [Windows](../knowledge/os-s/windows.md), [Linux](../knowledge/os-s/linux.md), and [Privilege Escalation](../knowledge/offensive-security/privilege-escalation.md) (still in Hebrew). Automated enumeration helpers exist for both systems (WinPEAS and LinPEAS are the best known), and the point of saying that in an interview is that you know what they check.
+Your own pages cover this: [Windows](../knowledge/os-s/windows.md), [Linux](../knowledge/os-s/linux.md), and [Privilege Escalation](../knowledge/offensive-security/privilege-escalation.md) (still in Hebrew). Automated enumeration helpers exist for both systems (WinPEAS and LinPEAS are the best known), and what matters is that you understand what they check.
 
 ### Defending against escalation
 

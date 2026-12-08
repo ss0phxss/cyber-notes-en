@@ -1,9 +1,5 @@
 # Teaching and Your Publications
 
-## What the interviewer is really testing
-
-Mentoring and publishing are **evidence** that you understand things well enough to explain them, and that you take initiative outside your job. Interviewers use them to test **depth**: if you wrote about it, expect a hard follow-up.
-
 ## The knowledge you need
 
 ### Your public work, ready for a 30-second pitch each
@@ -23,9 +19,9 @@ For each piece, write down the answers to these five questions, then say them ou
 4. **What surprised you?**
 5. **What's the defense or practical takeaway?**
 
-Keep your own articles open ([OAuthWHAT](../my-writings/digital-whisper/oauthewhat.md), [Deep into TCL](../my-writings/digital-whisper/deep-into-tcl.md), [Two Birds, One Stone](../my-writings/digital-whisper/two-birds-one-stone.md), and the [Medium articles](../my-writings/medium/index.md)) and make sure you can explain every claim in them. If you read it back and find something you can no longer defend, fix it before the interview.
+Keep your own articles open ([OAuthWHAT](../my-writings/digital-whisper/oauthewhat.md), [Deep into TCL](../my-writings/digital-whisper/deep-into-tcl.md), [Two Birds, One Stone](../my-writings/digital-whisper/two-birds-one-stone.md), and the [Medium articles](../my-writings/medium/index.md)) and make sure you can explain every claim in them. If you read it back and find something you can no longer defend, fix it.
 
-### Explaining hard things simply (the interview version)
+### Explaining hard things simply
 
 Practice **three levels** for any topic: one sentence for a child, one paragraph for a smart non-expert, and the real technical version.
 
@@ -69,7 +65,7 @@ Practice **three levels** for any topic: one sentence for a child, one paragraph
 
 ## Traps to avoid
 
-- **Not remembering your own article.** Re-read each before the interview.
+- **Not remembering your own article.** Re-read each one from time to time.
 - **Jargon with a non-technical audience.** Watch for words they haven't used.
 - **Underselling it.** Publishing in established security magazines and Digital Whisper is real, public evidence of expertise. Say so plainly.
 
