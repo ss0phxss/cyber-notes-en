@@ -1,5 +1,9 @@
 # Mock Interview: Rapid-Fire Questions
 
+> **On your resume:** everything above, in one place
+>
+> **Why it matters in interviews:** interviews move quickly between topics, so you need short, confident answers across your whole resume. **How often it comes up: very high.**
+
 How to use this page: have someone read each question, or cover the answer and say yours out loud **in under 30 seconds**. Then compare. The answers here are short on purpose. Add your own example from your experience to make them yours.
 
 ## Fundamentals
@@ -149,6 +153,32 @@ Writing forces precision, and every claim in an article has to survive a reader 
 
 **44. What do you do when you don't know something?**
 Say so, say how I'd find out, and then find out. A fast, honest "I don't know yet" beats a confident wrong answer.
+
+## Leadership, frameworks and escalation
+
+**45. What does a technical lead do on a research team?**
+Sets direction and priorities, keeps the work rigorous through review, unblocks and grows teammates, communicates results up and out, and owns the outcome. See [Technical Leadership](technical-leadership.md).
+
+**46. How do you use MITRE ATT&CK in practice?**
+As a shared language: plan around relevant techniques, tag findings with them, and check which techniques the client's detections actually cover.
+
+**47. OWASP Top 10 vs the Web Security Testing Guide?**
+The Top 10 is an awareness list. The WSTG is the detailed test methodology, and ASVS is the standard to measure an application against.
+
+**48. What do all injection vulnerabilities have in common?**
+Untrusted data reaches an interpreter mixed with instructions. The fix is the same idea everywhere: keep data and code separate.
+
+**49. How do you approach privilege escalation?**
+Enumerate first (identity, privileges, what runs as higher privilege, what I can modify, stored secrets), pick the least risky path, prove it, and note the fix.
+
+**50. What's the first thing you do in network reconnaissance?**
+Confirm scope, then go passive to active and tune timing so I don't disrupt the environment.
+
+**51. How do you research an unfamiliar protocol?**
+Read the specification, capture real traffic, build a model of states and fields, then ask: authentication, encryption, integrity, replay, input validation, error handling.
+
+**52. Tell me about your education and certifications.**
+Pick the one that taught you most, say what it covered, one thing you solved, and how you use it. See [Education and Certifications](education-and-certifications.md).
 
 ## Questions *you* should ask them
 

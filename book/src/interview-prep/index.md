@@ -17,20 +17,28 @@ Lessons built from the skills and experience on your resume. Each one has the sa
 
 ## Your resume, mapped to lessons
 
+Every item on your resume has a lesson, and every lesson opens with a box that quotes the resume line it covers and says **why it matters in interviews** and **how often it comes up**.
+
 | What's on your resume | Lesson |
 |---|---|
 | Professional summary, "tell me about yourself" | [Your Story in 60 Seconds](your-story.md) |
-| Web/API penetration testing, MITRE, OWASP | [Web and API Penetration Testing](web-api-pentesting.md) |
-| Vulnerability research and reproduction | [Vulnerability Research and Reproduction](vulnerability-research.md) |
+| Tech Lead on a research team; leading technical research | [Technical Leadership](technical-leadership.md) |
+| Web/API penetration testing | [Web and API Penetration Testing](web-api-pentesting.md) |
+| Injection vulnerabilities | [Injection Vulnerabilities](injection-vulnerabilities.md) |
+| MITRE, OWASP top ten | [MITRE ATT&CK and OWASP in Practice](mitre-and-owasp.md) |
+| Vulnerability research, vulnerability reproduction, vulnerability analysis | [Vulnerability Research and Reproduction](vulnerability-research.md) |
 | Client-facing penetration tests | [Client-Facing Penetration Tests](client-pentests.md) |
-| DAST product work, agentic penetration-testing research | [DAST and Agentic Penetration Testing](dast-and-agentic.md) |
+| DAST product work, agentic penetration-testing research, automated security testing | [DAST and Agentic Penetration Testing](dast-and-agentic.md) |
 | Source code analysis | [Source Code Analysis](source-code-analysis.md) |
-| Active Directory, Kerberos, DNS, SMB, network recon, privilege escalation | [Active Directory, Kerberos, DNS and SMB](ad-kerberos-network.md) |
-| Reverse engineering, memory corruption, GDB, Ghidra | [Reverse Engineering and Memory Corruption](reverse-engineering-memory.md) |
-| Windows, Linux, embedded systems, network protocols | [Windows, Linux, Embedded and Protocols](os-embedded-protocols.md) |
+| Active Directory, Kerberos, DNS, SMB | [Active Directory, Kerberos, DNS and SMB](ad-kerberos-network.md) |
+| Network reconnaissance, protocol research | [Network Reconnaissance and Protocol Research](network-recon-protocol-research.md) |
+| Privilege escalation | [Privilege Escalation](privilege-escalation.md) |
 | Defense evasion | [Defense Evasion: What to Say](defense-evasion.md) |
-| Burp Suite, Nmap, Nuclei, Python, AI engineering | [Tools, Python and AI](tools-python-ai.md) |
-| Mentoring, teaching, Digital Whisper, Global Security, Medium | [Teaching and Your Publications](teaching-and-writing.md) |
+| Memory corruptions, GDB, Ghidra, binary analysis | [Reverse Engineering and Memory Corruption](reverse-engineering-memory.md) |
+| Windows, Linux, embedded systems, network protocols | [Windows, Linux, Embedded and Protocols](os-embedded-protocols.md) |
+| Python, AI engineering, Burp Suite, Nmap, Nuclei | [Tools, Python and AI](tools-python-ai.md) |
+| Mentoring, teaching assistant, Digital Whisper, Global Security, Medium | [Teaching and Your Publications](teaching-and-writing.md) |
+| Education and certifications (B.A. in Communication, cyber practitioner course, Cisco Ethical Hacking, TryHackMe, honors) | [Education and Certifications](education-and-certifications.md) |
 | Everything, under pressure | [Mock Interview: Rapid-Fire Questions](mock-interview.md) |
 
 ## Two rules for a security interview

@@ -1,5 +1,9 @@
 # Tools, Python and AI
 
+> **On your resume:** "Programming & Tools: Python, AI engineering, Burp Suite, Nmap, Nuclei…"
+>
+> **Why it matters in interviews:** tools are the quickest thing to verify: expect a practical question on each, and sometimes a short coding task in Python. **How often it comes up: high.**
+
 ## What the interviewer is really testing
 
 Whether the tools are **extensions of your thinking** or a crutch. A strong answer explains *what the tool does under the hood* and *when you'd choose something else*. For Python and AI, they test whether you can build small, useful things and reason about their risks.

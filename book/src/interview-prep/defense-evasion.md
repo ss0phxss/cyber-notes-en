@@ -1,5 +1,9 @@
 # Defense Evasion: What to Say
 
+> **On your resume:** "Network & Domain Security: ... Defense Evasion ..."
+>
+> **Why it matters in interviews:** "defense evasion" is a loaded term. Interviewers want to hear how you understand detection, and that you work ethically and inside authorization. Expect a question on ethics and a question on detection. **How often it comes up: medium to high.**
+
 ## What the interviewer is really testing
 
 "Defense evasion" on a resume can mean very different things. The interviewer wants to find out three things: **do you understand how detection works**, **do you work ethically and inside authorization**, and **can you turn the knowledge into better defenses**. Technique trivia matters much less than all three.

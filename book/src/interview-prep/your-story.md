@@ -1,5 +1,9 @@
 # Your Story in 60 Seconds
 
+> **On your resume:** "Cybersecurity Researcher specializing in application and offensive security and vulnerability research. Experienced in vulnerability reproduction, penetration-testing, agentic research and client-facing penetration testing. Background in military cybersecurity research, as Tech Lead in a team focusing on network research and penetration testing." (Professional Summary)
+>
+> **Why it matters in interviews:** your summary is the first thing every interviewer reads, and "tell me about yourself" is asked in nearly every interview. It sets the tone for everything after it. **How often it comes up: very high.**
+
 ## What the interviewer is really testing
 
 "Tell me about yourself" is not small talk. They want to know, in one minute: **what you do, how deep you go, and whether you can communicate**. In a security role, communication is half the job, because every finding ends up in front of a developer, a manager or a client.

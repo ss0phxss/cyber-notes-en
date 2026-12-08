@@ -1,5 +1,9 @@
 # Windows, Linux, Embedded and Protocols
 
+> **On your resume:** "Researched vulnerabilities and attack vectors across Windows, Linux, embedded systems, and network protocols." and "Researched security weaknesses in operational systems..."
+>
+> **Why it matters in interviews:** breadth across operating systems and embedded systems is unusual, so it invites questions that test whether the breadth has real substance. Embedded and industrial systems are rare, which makes them a strong talking point. **How often it comes up: medium to high.**
+
 ## What the interviewer is really testing
 
 Breadth with substance: can you explain the **fundamentals of operating systems and protocols** well enough to reason about security across very different environments? Embedded and industrial systems stand out on a resume, because few candidates know them.
