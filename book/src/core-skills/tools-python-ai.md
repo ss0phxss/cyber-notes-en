@@ -103,3 +103,7 @@ Know these concepts at a working level:
 1. Write the header checker from memory, then extend it to read URLs from a file.
 2. Write one Nmap scan for a lab host and explain every flag you used.
 3. Describe the loop of a tool-calling agent in four steps, and point out where your code enforces limits.
+
+## Go deeper
+
+Each tool has its own hands-on lesson with a lab: [Ghidra](tools/ghidra.md), [GDB](tools/gdb.md), [Burp Suite](tools/burp-suite.md), [Nmap](tools/nmap.md), [Nuclei](tools/nuclei.md) and [Python for Security](tools/python-for-security.md). For attacking and testing AI systems, see [AI Security](../ai-security/index.md).

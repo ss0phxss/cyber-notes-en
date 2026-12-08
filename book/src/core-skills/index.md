@@ -36,6 +36,8 @@ Every item on your resume has a lesson.
 | Memory corruptions, GDB, Ghidra, binary analysis | [Reverse Engineering and Memory Corruption](reverse-engineering-memory.md) |
 | Windows, Linux, embedded systems, network protocols | [Windows, Linux, Embedded and Protocols](os-embedded-protocols.md) |
 | Python, AI engineering, Burp Suite, Nmap, Nuclei | [Tools, Python and AI](tools-python-ai.md) |
+| Hands-on practice with Ghidra, GDB, Burp Suite, Nmap, Nuclei and Python | [Hands-On Tools](tools/index.md) |
+| AI engineering: testing and breaking AI systems, agents and MCP | [AI Security](../ai-security/index.md) |
 | Mentoring, teaching assistant, Digital Whisper, Global Security, Medium | [Teaching and Your Publications](teaching-and-writing.md) |
 | Education and certifications (B.A. in Communication, cyber practitioner course, Cisco Ethical Hacking, TryHackMe, honors) | [Education and Certifications](education-and-certifications.md) |
 | Everything, under pressure | [Rapid-Fire Questions](rapid-fire-questions.md) |

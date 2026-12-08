@@ -75,3 +75,7 @@ What to be able to explain: **how** it works, **what it costs** (a little perfor
 1. Compile a tiny C program with a buffer overflow with all protections off, then on, and use `checksec` to compare. Say what changed.
 2. Open any small binary in Ghidra, rename five functions, and explain the program's purpose in two sentences.
 3. Without notes, explain your canaries article ("Two Birds, One Stone") in a minute: the problem, the mechanism, the limits.
+
+## Hands-on tool lessons
+
+Step-by-step labs for the two tools used here: [Ghidra](tools/ghidra.md) and [GDB](tools/gdb.md).
