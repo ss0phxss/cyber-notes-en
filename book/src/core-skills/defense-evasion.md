@@ -1,4 +1,4 @@
-# Defense Evasion: What to Say
+# Defense Evasion
 
 ## The knowledge you need
 
@@ -29,7 +29,7 @@ Your [How AV and EDR Detect Threats](../knowledge/offensive-security/av-edr-dete
 
 ## Say it like this
 
-**"I see defense evasion on your resume. What does that mean?"**
+**"What does defense evasion mean to you?"**
 
 > "For me it's about understanding how endpoint and network detection works, so I can tell a client honestly whether their controls would catch a realistic attacker, and help them improve. In an authorized assessment I look at where a control relies on one signal, such as a signature or a single API event, and what happens when that signal is missing. The output is never just 'I got past it.' It's a finding with a detection recommendation: what to log, what to correlate, what to alert on."
 

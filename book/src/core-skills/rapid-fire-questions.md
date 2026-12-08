@@ -1,4 +1,4 @@
-# Mock Interview: Rapid-Fire Questions
+# Rapid-Fire Questions
 
 How to use this page: have someone read each question, or cover the answer and say yours out loud **in under 30 seconds**. Then compare. The answers here are short on purpose. Add your own example from your experience to make them yours.
 
@@ -136,7 +136,7 @@ Memory is freed but a pointer to it is still used, so it may operate on realloca
 ## You and your work
 
 **40. Tell me about yourself.**
-Use your 60-second answer from [Your Story](your-story.md).
+Use your 60-second answer from [Your Professional Story](your-story.md).
 
 **41. What are you most proud of?**
 One finding or one piece of research, told in STAR format, ending on the impact.
@@ -175,14 +175,6 @@ Read the specification, capture real traffic, build a model of states and fields
 
 **52. Tell me about your education and certifications.**
 Pick the one that taught you most, say what it covered, one thing you solved, and how you use it. See [Education and Certifications](education-and-certifications.md).
-
-## Questions *you* should ask them
-
-- "What does a typical engagement or research project look like here from start to finish?"
-- "How do you validate findings before they reach a customer or a product?"
-- "How is research turned into product improvements, and how do you measure that?"
-- "What would success look like in the first six months?"
-- "How does the team stay current and share what it learns?"
 
 ## After you've drilled the list
 

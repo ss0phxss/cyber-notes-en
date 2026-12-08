@@ -1,4 +1,4 @@
-# Your Story in 60 Seconds
+# Your Professional Story
 
 ## The knowledge you need
 

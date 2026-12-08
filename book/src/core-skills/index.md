@@ -1,4 +1,4 @@
-# Interview Prep
+# Core Skills
 
 Lessons built from the skills and experience on your resume. Each one has the same shape, so you can drill it fast:
 
@@ -20,7 +20,7 @@ Every item on your resume has a lesson.
 
 | What's on your resume | Lesson |
 |---|---|
-| Professional summary, "tell me about yourself" | [Your Story in 60 Seconds](your-story.md) |
+| Professional summary, "tell me about yourself" | [Your Professional Story](your-story.md) |
 | Tech Lead on a research team; leading technical research | [Technical Leadership](technical-leadership.md) |
 | Web/API penetration testing | [Web and API Penetration Testing](web-api-pentesting.md) |
 | Injection vulnerabilities | [Injection Vulnerabilities](injection-vulnerabilities.md) |
@@ -32,15 +32,15 @@ Every item on your resume has a lesson.
 | Active Directory, Kerberos, DNS, SMB | [Active Directory, Kerberos, DNS and SMB](ad-kerberos-network.md) |
 | Network reconnaissance, protocol research | [Network Reconnaissance and Protocol Research](network-recon-protocol-research.md) |
 | Privilege escalation | [Privilege Escalation](privilege-escalation.md) |
-| Defense evasion | [Defense Evasion: What to Say](defense-evasion.md) |
+| Defense evasion | [Defense Evasion](defense-evasion.md) |
 | Memory corruptions, GDB, Ghidra, binary analysis | [Reverse Engineering and Memory Corruption](reverse-engineering-memory.md) |
 | Windows, Linux, embedded systems, network protocols | [Windows, Linux, Embedded and Protocols](os-embedded-protocols.md) |
 | Python, AI engineering, Burp Suite, Nmap, Nuclei | [Tools, Python and AI](tools-python-ai.md) |
 | Mentoring, teaching assistant, Digital Whisper, Global Security, Medium | [Teaching and Your Publications](teaching-and-writing.md) |
 | Education and certifications (B.A. in Communication, cyber practitioner course, Cisco Ethical Hacking, TryHackMe, honors) | [Education and Certifications](education-and-certifications.md) |
-| Everything, under pressure | [Mock Interview: Rapid-Fire Questions](mock-interview.md) |
+| Everything, under pressure | [Rapid-Fire Questions](rapid-fire-questions.md) |
 
-## Two rules for a security interview
+## Two rules for talking about security work
 
 1. **Always say who authorized it.** Every technique you describe happens inside scope, with permission, for a reason. Say it without being asked.
 2. **Always finish with the fix.** An attacker's trick is half an answer. The defender's control and how you'd detect it is the other half.
