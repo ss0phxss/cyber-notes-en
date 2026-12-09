@@ -31,3 +31,7 @@ For example:
 These paths let us bypass existing restrictions. It doesn't always work, but it's nice when it does ☺
 
 [https://gist.github.com/SleepyLctl/63a2da730a3d5abce5013f0f510b1fe2gist.github.com](https://gist.github.com/SleepyLctl/63a2da730a3d5abce5013f0f510b1fe2)
+
+## Go deeper
+
+A step-by-step lesson with worked exercises is in [Path Traversal from Zero](../../../../core-skills/path-traversal.md), and the long list of variations is in the [Patterns Field Guide](../../../../core-skills/path-traversal-patterns.md).

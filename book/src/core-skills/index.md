@@ -24,6 +24,7 @@ Every item on your resume has a lesson.
 | Tech Lead on a research team; leading technical research | [Technical Leadership](technical-leadership.md) |
 | Web/API penetration testing | [Web and API Penetration Testing](web-api-pentesting.md) |
 | Injection vulnerabilities | [Injection Vulnerabilities](injection-vulnerabilities.md) |
+| Path traversal: concepts, common mistakes, exercises, and a catalogue of patterns | [Path Traversal from Zero](path-traversal.md) and [Patterns Field Guide](path-traversal-patterns.md) |
 | MITRE, OWASP top ten | [MITRE ATT&CK and OWASP in Practice](mitre-and-owasp.md) |
 | Vulnerability research, vulnerability reproduction, vulnerability analysis | [Vulnerability Research and Reproduction](vulnerability-research.md) |
 | Client-facing penetration tests | [Client-Facing Penetration Tests](client-pentests.md) |

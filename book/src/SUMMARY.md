@@ -134,6 +134,8 @@
   - [Technical Leadership](core-skills/technical-leadership.md)
   - [Web and API Penetration Testing](core-skills/web-api-pentesting.md)
   - [Injection Vulnerabilities](core-skills/injection-vulnerabilities.md)
+  - [Path Traversal from Zero](core-skills/path-traversal.md)
+  - [Path Traversal Patterns: A Field Guide](core-skills/path-traversal-patterns.md)
   - [MITRE ATT&CK and OWASP in Practice](core-skills/mitre-and-owasp.md)
   - [Vulnerability Research and Reproduction](core-skills/vulnerability-research.md)
   - [Client-Facing Penetration Tests](core-skills/client-pentests.md)
