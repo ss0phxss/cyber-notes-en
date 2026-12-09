@@ -31,3 +31,7 @@
 נתיבים אלה מאפשרעם לנו לעקוף הגבלות קיימות. לא תמיד זה עובד, אבל נחמד אם כן☺
 
 [https://gist.github.com/SleepyLctl/63a2da730a3d5abce5013f0f510b1fe2gist.github.com](https://gist.github.com/SleepyLctl/63a2da730a3d5abce5013f0f510b1fe2)
+
+## להעמקה
+
+שיעור צעד אחר צעד עם תרגילים פתורים: [Path Traversal מאפס](../../../../core-skills/path-traversal.md), ורשימה ארוכה של וריאציות: [דפוסי Path Traversal: מדריך שטח](../../../../core-skills/path-traversal-patterns.md).

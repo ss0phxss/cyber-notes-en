@@ -134,6 +134,8 @@
   - [מנהיגות טכנית](core-skills/technical-leadership.md)
   - [בדיקות חדירות ל-Web ול-API](core-skills/web-api-pentesting.md)
   - [חולשות Injection](core-skills/injection-vulnerabilities.md)
+  - [Path Traversal מאפס](core-skills/path-traversal.md)
+  - [דפוסי Path Traversal: מדריך שטח](core-skills/path-traversal-patterns.md)
   - [MITRE ATT&CK ו-OWASP בפועל](core-skills/mitre-and-owasp.md)
   - [מחקר חולשות ושחזור](core-skills/vulnerability-research.md)
   - [בדיקות חדירות מול לקוחות](core-skills/client-pentests.md)

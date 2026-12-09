@@ -24,6 +24,7 @@
 | Tech Lead בצוות מחקר; הובלת מחקר טכני | [מנהיגות טכנית](technical-leadership.md) |
 | בדיקות חדירות ל-Web ול-API | [בדיקות חדירות ל-Web ול-API](web-api-pentesting.md) |
 | חולשות Injection | [חולשות Injection](injection-vulnerabilities.md) |
+| Path Traversal: מושגים, טעויות נפוצות, תרגילים וקטלוג דפוסים | [Path Traversal מאפס](path-traversal.md) ו[דפוסי Path Traversal: מדריך שטח](path-traversal-patterns.md) |
 | MITRE, OWASP Top 10 | [MITRE ATT&CK ו-OWASP בפועל](mitre-and-owasp.md) |
 | מחקר חולשות, שחזור חולשות, ניתוח חולשות | [מחקר חולשות ושחזורן](vulnerability-research.md) |
 | בדיקות חדירות מול לקוחות | [בדיקות חדירות מול לקוחות](client-pentests.md) |
