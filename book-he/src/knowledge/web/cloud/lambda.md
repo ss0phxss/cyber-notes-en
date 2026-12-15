@@ -34,8 +34,4 @@
 
 חשוב לציין שאף על פי שלמבדה עולה בסביבה מבודדת, היא לא לגמרי מאובטחת, הכל תלוי במי שיוצר את הלמבדה, אם הוא דואג לאבטחתו של הקוד שלו, הוא יוצר סביבה מאובטחת, אם לא - הסביבה יכולה להיות מנוצלת.
 
-[LAMBDA security.docx](https://688383584-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FeQ8eNIbyfo5XQ28ydUNK%2Fuploads%2FSvDVYLdppz6uWw5lrW8T%2FLAMBDA%20security.docx?alt=media&token=f531de4f-e924-4dca-95af-c4c4d450e836)
-
-838KB
-
-[Open](https://688383584-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FeQ8eNIbyfo5XQ28ydUNK%2Fuploads%2FSvDVYLdppz6uWw5lrW8T%2FLAMBDA%20security.docx?alt=media&token=f531de4f-e924-4dca-95af-c4c4d450e836)
+*קובץ מצורף: LAMBDA security.docx (838KB). הקובץ אינו מאוחסן בספר הזה.*

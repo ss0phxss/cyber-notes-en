@@ -92,7 +92,7 @@ Of course, the windowsAPI is often abused for attacks, for the simple reason tha
 
 <https://github.com/ss0phxss/C_Injector>
 
-[ShellCodeInjector.txt](https://688383584-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FeQ8eNIbyfo5XQ28ydUNK%2Fuploads%2F2VLHIusrYmmZoSUfE8vb%2FShellCodeInjector.txt?alt=media&token=92c3cc63-1b13-4b72-b01d-5e44d55d0933)
+*Attachment: ShellCodeInjector.txt. The file is not hosted in this book.*
 
 ---
 

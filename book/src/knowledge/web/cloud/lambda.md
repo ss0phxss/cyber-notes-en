@@ -34,4 +34,4 @@ How a lambda environment operates:
 
 It's important to note that even though lambda comes up in an isolated environment, it isn't completely secure. It all depends on whoever creates the lambda: if they take care of their code's security, they create a secure environment, and if not - the environment can be exploited.
 
-[LAMBDA security.docx](https://688383584-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FeQ8eNIbyfo5XQ28ydUNK%2Fuploads%2FSvDVYLdppz6uWw5lrW8T%2FLAMBDA%20security.docx?alt=media&token=f531de4f-e924-4dca-95af-c4c4d450e836)
+*Attachment: LAMBDA security.docx. The file is not hosted in this book.*
