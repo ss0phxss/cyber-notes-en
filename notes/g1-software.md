@@ -1,0 +1,40 @@
+# g1-software notes
+
+- index: source file is the Software page plus GitBook template boilerplate (markdown-hero image, "Feel free to test it out...", "If you have multiple files, GitBook..."). Dropped those; kept all real content.
+- index: stack/heap text and table say "The HEAP is FIFO, the STACK is LIFO" and "HEAP: can be FIFO". Technically wrong (the heap has no FIFO order). Translated as written.
+- index: table was flattened one cell per line in the source; rebuilt as a Markdown table, same rows.
+- index: page-table example says program A accesses "physical address 0x00023233" (should be a virtual address) and "the Page Table assigns its page for every frame" (direction reversed). Translated as written.
+- index: "VIRTUAL MEMORY ... backup for RAM" and "stack ... cleaned when run ends" kept as is. "Memory violation" code 0xC0000005 kept.
+- index: "לאיזון הקוד" typo handled in binary (see below); "5000 calculations a minute" for ENIAC kept as written (commonly cited as per second).
+- binary: Little/Big Endian examples look swapped. Source says little endian shows 0x12345678 as "12 34 56 78" and big endian as "78 56 34 12"; real little endian is 78 56 34 12. Translated as written. Also "smallest digit is first" is consistent with real little endian but contradicts the example.
+- binary: "text is loaded to the code area" - source had typo "לאיזון הקוד", read as "לאזור הקוד".
+- binary: BSS described as "variables not defined in the program" (really uninitialized/zero-initialized). Kept.
+- binary: rbp paragraph is garbled ("objective marker of the location, relative in memory"). Translated as written.
+- binary: "For example, when there's the following program:" and the shellcode "as in the following example" have nothing after them (images/code missing). Added the invisible no-example comment in both places.
+- binary: heading ": GOT" had the colon on the wrong side; fixed to "GOT:".
+- binary: "mmap ... NX bit won't stop execution" kept; claim is loosely worded (mmap with exec permission).
+- assembly: AT&T is described as a processor type; it is a syntax. Source "mov %rax $5" kept as written (real AT&T would be movq $5, %rax).
+- assembly: "mov rax, [rbx]" explained as loading into "eax" in one place and rax in another. Kept as written.
+- assembly: "jcc" and "cmp compares 2 variables... if it meets the condition, then jump" is garbled. Translated as written.
+- assembly: "Types of jumps:" is followed by nothing; added the no-example comment.
+- assembly: the "Calling Conventions" heading appears twice (once as an empty stub section). Kept both.
+- assembly: epilogue section says the function "ends with the prologue" (almost certainly meant epilogue). Translated as written.
+- assembly: "RSP goes down" in the prologue (correct on x86, stack grows down), kept. "xor is faster, by one byte" kept as written (really means smaller encoding).
+- assembly: signed range "from 127 to minus 128" kept as written. ZF described as "true or false" kept.
+- assembly: "TF flag ... shows up when debugging and a command isn't working properly" is inaccurate (trap flag enables single-stepping). Kept as written.
+- assembly: "switch ... is a kind of elif" kept. "edi changes to rdi" parenthetical kept.
+- assembly: many sentences end in colons with the code/image missing (example, C function, assembly listing, stack at end of function, switch translation, unsigned bits, signed range, signed/unsigned jumps). Added the no-example comment at each. Page is otherwise a finished study page, so no Draft banner.
+- assembly: IDIV paragraph is written twice (second time with the CDQ explanation in full). Kept both.
+- assembly: "mov rbp, rsp ... instead of RSP+offset, it'll be RBP-/+ bytes" kept.
+- c-lang: "TEXT: C has no string type; 'שלום'" kept the Hebrew sample word in quotes with an English gloss in parentheses.
+- c-lang: BSS described as "dynamic global variables (auto-initialized to 0)". Kept.
+- c-lang: "memory leak ... can even crash the processor" is technically off (it can exhaust memory/crash the program or system). Translated as written.
+- c-lang: DANGLING POINTER aside "(I don't know how to phrase it...)" kept as her own aside.
+- c-lang: "calloc is more for long-term performance" claim kept as written.
+- c-lang: "Rules" bullets: "INT *P = NULL" escaped the asterisk-less form; kept casing as in source.
+- c-lang: sockets "predefined STRUCTS that you only need to fill in" and libc printf address both end in colons with nothing after; added the no-example comment.
+- c-lang: CLR described as the engine for ".NET and PowerShell"; Python also called "managed". Kept as written (loose usage of "managed").
+- python: ping/requests paragraphs describe scripts whose code is not on the page (only the two demos and the `if __name__` question are present). "Question: what does this piece of code do" has no snippet. Kept the prose as written, added the no-example comment for the missing snippet. The `res.returncode` typo ("es.returncode") fixed silently.
+- python: the section about ping appears right after the Person class without a heading; kept in the same order.
+- python: no Draft banner, though the page is clearly patchy.
+- mvc: source table was flattened with the bulleted checks under each part; rebuilt as a 2-column Markdown table with inline <ul> lists so bullets render. Wording unchanged.

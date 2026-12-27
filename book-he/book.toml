@@ -1,0 +1,22 @@
+[book]
+title = "TheSophKophBook"
+authors = ["Sophia Shwajkowski"]
+language = "he"
+text-direction = "rtl"
+src = "src"
+
+[build]
+build-dir = "../book/book/he"
+
+[output.html]
+no-section-label = true
+default-theme = "light"
+preferred-dark-theme = "light"
+additional-css = ["theme/y2k.css", "theme/rtl.css"]
+additional-js = ["theme/checklist.js", "theme/labs.js", "theme/lang-switch.js", "theme/disclaimer.js", "theme/retro.js"]
+site-url = "/cyber-notes-en/he/"
+git-repository-url = "https://github.com/ss0phxss/cyber-notes-en"
+
+[output.html.fold]
+enable = true
+level = 0

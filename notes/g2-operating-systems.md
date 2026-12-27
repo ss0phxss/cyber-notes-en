@@ -1,0 +1,22 @@
+# g2-operating-systems notes
+
+- windows.md: "run time linking ... as in the following example:" has no example in the source; kept the sentence, added an invisible comment.
+- windows.md: "In addition every function is defined as either input or output:" is followed by nothing in the source (image missing); kept as is.
+- windows.md: heading "### : DLL - Dynamic Link Library" tidied to "### DLL - Dynamic Link Library". Hebrew "thread = tahlikhon" aside kept as a short gloss. GitBook file-attachment widget ("3KB", "Open") dropped, link to ShellCodeInjector.txt kept.
+- windows.md: last line says "ntdl" (typo for ntdll), fixed silently. "sting antivirus" (עקוץ, slang for bypass) translated as "sting (bypass)".
+- windows.md: "the processor saves the registers of the current process (PCB)" and "the thread is a program launched from the main process" kept as written; loosely worded but not changed.
+- linux.md: marked Draft (open questions, empty sections, TODO-style headings like the KCONFIG/SLAB/IOCTL question lists).
+- linux.md: "How it happens:" (Kernel Command Line) and "The relevant zones are:" end with nothing; kept, added invisible comments.
+- linux.md: "?? What is the kernel ring kernel" - source garbled (probably "kernel ring buffer"); kept literally.
+- linux.md: "kernel initiates a conversation with the kernel" - source says kernel-to-kernel; probably meant kernel-to-user. Translated literally.
+- linux.md: eBPF described as "a virtual operating system on top of the current OS", and "BFP()" (really bpf()) - technically loose/typo; translated faithfully. Also "PROCFS/SYSFC" typo kept as SYSFC.
+- linux.md: "init ... temporary file system" conflates init and initramfs; "boot/vmilinuz/" (vmlinuz) kept as written. KMALLOC "up to 1MB" kept (actual limit is higher/architecture dependent).
+- linux.md: Kernel Hooking section lists Windows structures (SSDT, IRP) under Linux; kept. The duplicated lines after the list were a flattened GitBook table (header "Explanation / Name"); rebuilt as a 2-column table. The stray line "Changing the SSDT table..." before it is kept. Split first-row text joined.
+- linux.md: "(I couldn't be bothered to write it, copy-paste from CHAT:)" kept in her voice; the layer list was left as plain lines, not reformatted.
+- linux.md: "mkdir - create a directory"... command list kept as plain paragraphs; "apt install - download packages and packages" (source: packages and "packgim") kept.
+- linux.md: "תהליך BIOS/UEFI" translated as "The BIOS/UEFI process"; "runlevel/target, which is multiuser" kept.
+- android.md: "XIOMI" fixed to XIAOMI; "most popular" (source "הבין פופולאריות") read as "most popular". Flattened two-column text rebuilt as a table; emoji kept.
+- macos.md: "Macs ... Apple moved in 2020" kept. Author's aside about never touching a Macintosh kept.
+- ios.md: title is "IOS" as in the task; text says "iOS" except the first sentence where the source writes IOS, kept.
+- embedded.md: "optimization repository" for Historian (מאגר אופטימיזציה) translated literally. "sequence-of-events" etc. kept in Latin letters. Modbus line "if a fault occurs the device returns an exception code" kept.
+- All pages: link-card widgets ("[![Logo]...]") turned into plain links with the card title; images kept unchanged.

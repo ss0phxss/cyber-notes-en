@@ -1,0 +1,13 @@
+/* Hebrew edition: right-to-left layout, code stays left-to-right */
+.content main { text-align: right; }
+pre, pre code, code, .hljs { direction: ltr; text-align: left; }
+.content table { direction: rtl; }
+.content table td:nth-child(2) { white-space: normal; }
+.sidebar { border-right: 0; border-left: 1px solid var(--line); }
+.content li:has(> input[type="checkbox"]) { margin-left: 0; margin-right: -1.2em; }
+.content table, .content pre { text-align: initial; }
+.content li:has(> input[type="checkbox"]) { margin-left: 0; }
+.fb-search { left: 14px; right: 8px; }
+.profile dd a[href^="my-writings"] { unicode-bidi: isolate; }
+pre { border-left: 1px solid var(--line); border-right: 4px solid var(--blue-mid); }
+.profile dd { unicode-bidi: plaintext; text-align: right; }
