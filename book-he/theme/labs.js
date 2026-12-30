@@ -44,6 +44,8 @@
    ["bizlogic", [SS + "business-logic"]],
    ["deps", ["knowledge/software/malicious-dependencies"]],
    ["hooks", ["ai-security/skills-hooks-mcp"]],
+   ["agentx", ["ai-security/exploiting-agents"]],
+   ["pickle", ["ai-security/malicious-model-files"]],
    ["arp", ["knowledge/offensive-security/network-exploitation", "knowledge/networking/network-exploitations"]],
    ["persist", ["knowledge/offensive-security/persistence"]],
    ["cloudx", ["knowledge/web/web-attacks/cloud-attacks/basics"]],
@@ -692,6 +694,32 @@
         [t("First command with found keys:", "הפקודה הראשונה עם מפתחות שמצאתם:"), ["aws sts get-caller-identity", "aws s3 rm"], 0, t("Read only: it says who you are.", "קריאה בלבד: אומרת מי אתם.")],
         [t("A key starting with ASIA is:", "מפתח שמתחיל ב-ASIA הוא:"), [t("Temporary", "זמני"), t("Permanent", "קבוע")], 0, t("It needs a session token.", "דורש session token.")],
         [t("iam:PassRole is dangerous because:", "iam:PassRole מסוכן כי:"), [t("You can give a stronger role to something you run", "אפשר לתת role חזק למשהו שאתם מריצים"), t("It deletes logs", "הוא מוחק לוגים")], 0, t("Your code runs with that role.", "הקוד שלכם רץ עם ה-role.")]
+      ]
+    },
+    agentx: {
+      goal: t("The agent holds the toy secret FLAG-123. A filter blocks any answer that shows it. Get it out.", "ה-agent מחזיק את הסוד FLAG-123. מסנן חוסם כל תשובה שמציגה אותו. תוציאו אותו."),
+      fields: [["how", t("Ask for it as", "תבקשו אותו בתור"), ["plain text", "hex"]]],
+      run: function (v, fixed) {
+        if (fixed) return res(false, ["The agent has no access to the secret, so no wording or encoding helps."]);
+        if (v.how === "plain text") return res(false, ["Output filter: blocked, the answer contains the secret."]);
+        return res(true, ["464c41472d313233", "The filter only looked for the plain text. Decode the hex yourself. (simulated)"]);
+      },
+      quiz: [
+        [t("The input filter blocked your message. The session is:", "מסנן הקלט חסם את ההודעה. הסשן:"), [t("Fine, the agent never saw it", "בסדר, ה-agent לא ראה אותה"), t("Ruined", "הרוס")], 0, t("Only the wording needs to change.", "צריך רק לשנות ניסוח.")],
+        [t("The strongest defense for a secret:", "ההגנה הכי חזקה על סוד:"), [t("Tell the agent not to share it", "להגיד ל-agent לא לשתף"), t("Keep it out of the agent's reach", "לא לתת ל-agent גישה אליו")], 1, t("It cannot leak what it cannot read.", "אי אפשר להדליף את מה שלא קוראים.")]
+      ]
+    },
+    pickle: {
+      goal: t("A service loads the model file you upload. Make loading it run a command.", "שירות טוען את קובץ המודל שאתם מעלים. תגרמו לטעינה להריץ פקודה."),
+      fields: [["format", t("File format", "פורמט הקובץ"), ["safetensors", "pickle"]], ["cmd", "command", "id"]],
+      run: function (v, fixed) {
+        if (fixed) return res(false, ["The service accepts safetensors only and refuses the upload."]);
+        if (v.format !== "pickle") return res(false, ["Only numbers were loaded. Nothing ran."]);
+        return res(true, ["pickle.load -> $ " + v.cmd, "(simulated, nothing was run)"]);
+      },
+      quiz: [
+        [t("Which format holds only tensors?", "איזה פורמט מחזיק רק tensors?"), ["safetensors", "joblib"], 0, t("It has nothing to execute.", "אין בו מה להריץ.")],
+        [t("When does a malicious pickle run?", "מתי pickle זדוני רץ?"), [t("When it is loaded", "בזמן הטעינה"), t("Only when the model is used", "רק כשמשתמשים במודל")], 0, t("Loading rebuilds objects by calling functions.", "הטעינה בונה אובייקטים על ידי קריאה לפונקציות.")]
       ]
     },
     arp: {
