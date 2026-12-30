@@ -44,7 +44,7 @@
    ["bizlogic", [SS + "business-logic"]],
    ["deps", ["knowledge/software/malicious-dependencies"]],
    ["hooks", ["ai-security/skills-hooks-mcp"]],
-   ["arp", ["knowledge/offensive-security/network-exploitation"]],
+   ["arp", ["knowledge/offensive-security/network-exploitation", "knowledge/networking/network-exploitations"]],
    ["persist", ["knowledge/offensive-security/persistence"]],
    ["cloudx", ["knowledge/web/web-attacks/cloud-attacks/basics"]],
    ["netre", [VR + "reversing-a-network-tool"]],

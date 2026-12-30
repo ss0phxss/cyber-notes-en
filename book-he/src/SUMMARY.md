@@ -140,7 +140,7 @@
     - [ניתוח קוד מקור](knowledge/web/source-code-analysis/review-method.md)
 - [Cryptography](knowledge/cryptography.md)
 - [Networking](knowledge/networking/index.md)
-  - [NETWORK EXPLOITATIONS](knowledge/networking/network-exploitations.md)
+  - [מתקפות רשת](knowledge/networking/network-exploitations.md)
   - [PROTOCOLS](knowledge/networking/protocols.md)
   - [How Telecommunication Works](knowledge/networking/telecommunications.md)
   - [סיור ברשת ומחקר פרוטוקולים](knowledge/networking/recon-and-protocol-research.md)

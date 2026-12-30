@@ -140,7 +140,7 @@
     - [Source Code Analysis](knowledge/web/source-code-analysis/review-method.md)
 - [Cryptography](knowledge/cryptography.md)
 - [Networking](knowledge/networking/index.md)
-  - [NETWORK EXPLOITATIONS](knowledge/networking/network-exploitations.md)
+  - [Network Attacks](knowledge/networking/network-exploitations.md)
   - [PROTOCOLS](knowledge/networking/protocols.md)
   - [How Telecommunication Works](knowledge/networking/telecommunications.md)
   - [Network Reconnaissance and Protocol Research](knowledge/networking/recon-and-protocol-research.md)
