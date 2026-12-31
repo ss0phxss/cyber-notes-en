@@ -12,7 +12,7 @@ A plain chatbot can only say things. An **agent** can **do** things: it plans, c
 
 **Key point for security:** steps 3 and 4 are where control lives. The model *proposes*. The harness *disposes*. Every permission check, allow-list, rate limit and approval must be in the harness, not in the prompt.
 
-## 2. Excessive agency (OWASP LLM06)
+## 2. Excessive agency (OWASP LLM03)
 
 The model has more power than the task needs. Three forms:
 
@@ -36,7 +36,7 @@ If all three are present, a prompt injection hidden in the untrusted content can
 
 **Test:** for the agent in front of you, answer yes or no for each leg. Three yeses is a finding by design, before you've tried a single injection.
 
-## 4. Improper output handling (OWASP LLM05)
+## 4. Improper output handling (OWASP LLM10)
 
 The model's output is untrusted. If the application uses it unsafely, classic web vulnerabilities return:
 

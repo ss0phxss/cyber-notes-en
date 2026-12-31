@@ -33,20 +33,20 @@
 
 ### OWASP Top 10 for LLM Applications
 
-במהדורת 2025 יש את הסיכונים האלה (תבדקו באתר הרשמי, כי יש גם מהדורת 2026 והמספור משתנה בין מהדורות, ולכן מדברים על הסיכונים לפי **שם**):
+במהדורת 2026 יש את הסיכונים האלה (תבדקו באתר הרשמי, כי יש גם מהדורת 2026 והמספור משתנה בין מהדורות, ולכן מדברים על הסיכונים לפי **שם**):
 
 | מזהה (2025) | סיכון | בשורה אחת |
 |---|---|---|
 | LLM01 | **Prompt Injection** | קלט ששינה את ההתנהגות של המודל, ישר או דרך תוכן שהוא קורא |
 | LLM02 | **Sensitive Information Disclosure** | המודל חושף נתונים פרטיים, סודיים או אישיים |
-| LLM03 | **Supply Chain** | מודלים, מאגרי נתונים, plugins או תלויות שנפרצו |
-| LLM04 | **Data and Model Poisoning** | נתוני אימון או fine-tuning ששיבשו, או מקורות ידע מורעלים |
-| LLM05 | **Improper Output Handling** | פלט של מודל שמשתמשים בו אחר כך בצורה לא בטוחה (XSS, injection, הרצת קוד) |
-| LLM06 | **Excessive Agency** | יותר מדי כלים, הרשאות או אוטונומיה בשביל המשימה |
-| LLM07 | **System Prompt Leakage** | מחלצים הוראות נסתרות שחושפות סודות או לוגיקה |
-| LLM08 | **Vector and Embedding Weaknesses** | התקפות על retrieval, על embeddings ועל vector stores |
-| LLM09 | **Misinformation** | פלט שגוי שנשמע בטוח בעצמו, ואנשים פועלים לפיו |
-| LLM10 | **Unbounded Consumption** | ניצול לרעה של כוח חישוב וכסף: denial of service, "denial of wallet" |
+| LLM03 | **Excessive Agency** | יותר מדי כלים, הרשאות או אוטונומיה בשביל המשימה |
+| LLM04 | **Supply Chain** | מודלים, מאגרי נתונים, plugins או תלויות שנפרצו |
+| LLM05 | **Data and Model Poisoning** | נתוני אימון או fine-tuning ששיבשו, או מקורות ידע מורעלים |
+| LLM06 | **Unbounded Consumption** | ניצול לרעה של כוח חישוב וכסף: denial of service, "denial of wallet" |
+| LLM07 | **Misinformation** | פלט שגוי שנשמע בטוח בעצמו, ואנשים פועלים לפיו |
+| LLM08 | **Hidden Context Exposure** | מחלצים הוראות נסתרות שחושפות סודות או לוגיקה |
+| LLM09 | **Vector and Embedding Weaknesses** | התקפות על retrieval, על embeddings ועל vector stores |
+| LLM10 | **Improper Output Handling** | פלט של מודל שמשתמשים בו אחר כך בצורה לא בטוחה (XSS, injection, הרצת קוד) |
 
 OWASP מפרסמים בנפרד גם את עשרת הסיכונים העיקריים ל-**Agentic**, וגם cheat sheet שמתמקד ב-MCP. הקישורים בסוף העמוד.
 
@@ -70,7 +70,7 @@ ATLAS (Adversarial Threat Landscape for AI Systems) הוא ל-AI מה ש-ATT&CK 
 ## 5. למידה נוספת
 
 - [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) (המקור הרשמי, עם המהדורות העדכניות).
-- [LLM01 Prompt Injection, הערך הרשמי](https://genai.owasp.org/llmrisk/llm01-prompt-injection/).
+- [LLM01 Prompt Injection, הערך הרשמי](https://genai.owasp.org/llm2026/llm012026-prompt-injection/).
 - [MITRE ATLAS](https://atlas.mitre.org/).
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework).
 - [Google Secure AI Framework (SAIF)](https://saif.google/).

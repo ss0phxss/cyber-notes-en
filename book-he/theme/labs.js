@@ -46,6 +46,7 @@
    ["hooks", ["ai-security/skills-hooks-mcp"]],
    ["agentx", ["ai-security/exploiting-agents"]],
    ["pickle", ["ai-security/malicious-model-files"]],
+   ["owasp", ["ai-security/owasp-llm-top-10"]],
    ["arp", ["knowledge/offensive-security/network-exploitation", "knowledge/networking/network-exploitations"]],
    ["persist", ["knowledge/offensive-security/persistence"]],
    ["cloudx", ["knowledge/web/web-attacks/cloud-attacks/basics"]],
@@ -722,6 +723,20 @@
         [t("When does a malicious pickle run?", "מתי pickle זדוני רץ?"), [t("When it is loaded", "בזמן הטעינה"), t("Only when the model is used", "רק כשמשתמשים במודל")], 0, t("Loading rebuilds objects by calling functions.", "הטעינה בונה אובייקטים על ידי קריאה לפונקציות.")]
       ]
     },
+    owasp: {
+      goal: t("Name the risk. Pick a story, then pick the OWASP entry that fits it best.", "תנו שם לסיכון. בחרו סיפור, ואז את הסעיף ב-OWASP שהכי מתאים."),
+      fields: [["story", t("Story", "סיפור"), ["bot can delete users", "reply runs as script", "huge token bill", "invented package name"]], ["risk", "OWASP", ["Excessive Agency", "Improper Output Handling", "Unbounded Consumption", "Misinformation"]]],
+      run: function (v, fixed) {
+        var answers = { "bot can delete users": "Excessive Agency", "reply runs as script": "Improper Output Handling", "huge token bill": "Unbounded Consumption", "invented package name": "Misinformation" };
+        var right = Object.prototype.hasOwnProperty.call(answers, v.story) && answers[v.story] === v.risk;
+        return res(right, [right ? "Correct: " + v.risk : "Not the best fit. Ask what actually went wrong: permissions, output, cost or truth?"]);
+      },
+      quiz: [
+        [t("A system prompt holds an API key. The real mistake is:", "ב-system prompt יש מפתח API. הטעות האמיתית:"), [t("The secret is there at all", "שהסוד נמצא שם בכלל"), t("The prompt did not say to keep it private", "שה-prompt לא אמר לשמור אותו")], 0, t("Assume hidden context can be extracted.", "תניחו שאפשר לחלץ הקשר מוסתר.")],
+        [t("Which risk has no reliable prevention through prompting?", "איזה סיכון אי אפשר למנוע באמינות בעזרת prompt?"), ["Prompt Injection", "Unbounded Consumption"], 0, t("Data and instructions share one stream. Limit what the model can do.", "נתונים והוראות באותו זרם. מגבילים מה המודל יכול לעשות.")],
+        [t("Where should permission checks for RAG happen?", "איפה בודקים הרשאות ב-RAG?"), [t("Ask the model to filter", "מבקשים מהמודל לסנן"), t("Inside the search query, on the server", "בתוך שאילתת החיפוש, בשרת")], 1, t("The model must never see what the user may not.", "המודל לא צריך לראות מה שאסור למשתמש.")]
+      ]
+    },
     arp: {
       goal: t("Make the victim send its gateway traffic to you. Whose MAC do you claim the gateway has?", "גרמו לקורבן לשלוח אליכם את התעבורה ל-gateway. איזה MAC תטענו שיש ל-gateway?"),
       fields: [["mac", t("MAC in your ARP reply", "MAC בתשובת ה-ARP"), ["gateway: aa:aa", "attacker: bb:bb"]]],
@@ -849,7 +864,7 @@
       out.textContent = r.out;
       verdict.hidden = false;
       verdict.className = "lab-verdict " + (r.pwned ? "pwned" : "safe");
-      verdict.textContent = r.pwned ? (id === "retools" || id === "netre" ? t("✅ Found it!", "✅ מצאתם!") : t("💥 Exploited!", "💥 נפרץ!")) : t("🛡 No luck (yet).", "🛡 עוד לא.");
+      verdict.textContent = r.pwned ? (id === "retools" || id === "netre" || id === "owasp" ? t("✅ Found it!", "✅ מצאתם!") : t("💥 Exploited!", "💥 נפרץ!")) : t("🛡 No luck (yet).", "🛡 עוד לא.");
     });
     play.appendChild(form);
     play.appendChild(out);

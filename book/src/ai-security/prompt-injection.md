@@ -73,6 +73,6 @@ Include: the entry point, the planted content and exact text, the victim flow, t
 
 ## 8. Learn more
 
-- [OWASP LLM01: Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/).
+- [OWASP LLM01: Prompt Injection](https://genai.owasp.org/llm2026/llm012026-prompt-injection/).
 - [Simon Willison on the "lethal trifecta"](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/): the clearest explanation of why injection plus tools plus private data is dangerous.
 - [PortSwigger Web Security Academy: LLM attacks](https://portswigger.net/web-security/llm-attacks): free interactive labs.

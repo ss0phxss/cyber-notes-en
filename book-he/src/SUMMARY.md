@@ -194,6 +194,7 @@
   - [How AI Works](ai-security/how-ai-works.md)
   - [Skills, Hooks, MCP and Claude's Structure](ai-security/skills-hooks-mcp.md)
   - [איך אפליקציות AI נשברות](ai-security/threat-model.md)
+  - [OWASP Top 10 ל-LLM](ai-security/owasp-llm-top-10.md)
   - [Prompt Injection](ai-security/prompt-injection.md)
   - [Jailbreaks ו-Guardrails](ai-security/jailbreaks-and-guardrails.md)
   - [Agents and Tools (סוכנים וכלים)](ai-security/agents-and-tools.md)

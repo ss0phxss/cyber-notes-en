@@ -33,20 +33,20 @@ The consequence for design: **enforce security outside the model.** Authorizatio
 
 ### OWASP Top 10 for LLM Applications
 
-The 2025 edition lists the following (check the official site, because a 2026 edition exists and numbering changes between editions, so refer to risks by **name**):
+The 2026 edition lists the following (check the official site, because a 2026 edition exists and numbering changes between editions, so refer to risks by **name**):
 
 | ID (2025) | Risk | In one line |
 |---|---|---|
 | LLM01 | **Prompt Injection** | Input that changes the model's behavior, directly or through content it reads |
 | LLM02 | **Sensitive Information Disclosure** | The model reveals private, confidential or personal data |
-| LLM03 | **Supply Chain** | Compromised models, datasets, plugins or dependencies |
-| LLM04 | **Data and Model Poisoning** | Tampered training or fine-tuning data, or poisoned knowledge sources |
-| LLM05 | **Improper Output Handling** | Model output used unsafely downstream (XSS, injection, code execution) |
-| LLM06 | **Excessive Agency** | Too many tools, permissions or autonomy for the task |
-| LLM07 | **System Prompt Leakage** | Hidden instructions extracted, exposing secrets or logic |
-| LLM08 | **Vector and Embedding Weaknesses** | Attacks on retrieval, embeddings and vector stores |
-| LLM09 | **Misinformation** | Confident wrong output that people act on |
-| LLM10 | **Unbounded Consumption** | Abuse of compute and cost: denial of service, "denial of wallet" |
+| LLM03 | **Excessive Agency** | Too many tools, permissions or autonomy for the task |
+| LLM04 | **Supply Chain** | Compromised models, datasets, plugins or dependencies |
+| LLM05 | **Data and Model Poisoning** | Tampered training or fine-tuning data, or poisoned knowledge sources |
+| LLM06 | **Unbounded Consumption** | Abuse of compute and cost: denial of service, "denial of wallet" |
+| LLM07 | **Misinformation** | Confident wrong output that people act on |
+| LLM08 | **Hidden Context Exposure** | Hidden instructions extracted, exposing secrets or logic |
+| LLM09 | **Vector and Embedding Weaknesses** | Attacks on retrieval, embeddings and vector stores |
+| LLM10 | **Improper Output Handling** | Model output used unsafely downstream (XSS, injection, code execution) |
 
 OWASP also publishes a separate **Agentic** top ten and an MCP-focused cheat sheet. Links are at the end of this page.
 
@@ -70,7 +70,7 @@ ATLAS (Adversarial Threat Landscape for AI Systems) is to AI what ATT&CK is to e
 ## 5. Learn more
 
 - [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) (the official source, with the current editions).
-- [LLM01 Prompt Injection, official entry](https://genai.owasp.org/llmrisk/llm01-prompt-injection/).
+- [LLM01 Prompt Injection, official entry](https://genai.owasp.org/llm2026/llm012026-prompt-injection/).
 - [MITRE ATLAS](https://atlas.mitre.org/).
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework).
 - [Google Secure AI Framework (SAIF)](https://saif.google/).
